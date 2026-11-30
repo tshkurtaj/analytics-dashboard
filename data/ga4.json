@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-11-29T07:16:56.836Z",
+  "updatedAt": "2026-11-30T07:23:01.409Z",
   "range": {
-    "start": "2026-11-22",
-    "end": "2026-11-28"
+    "start": "2026-11-23",
+    "end": "2026-11-29"
   },
   "rows": [
-    {
-      "date": "20261122",
-      "totalUsers": 116369,
-      "newUsers": 52897,
-      "pageviews": 158218,
-      "sessions": 125987,
-      "bounceRate": 0.6029987220903744,
-      "averageSessionDuration": 177.33784109620834,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 36755
-        },
-        {
-          "source": "smartnews.com",
-          "users": 26100
-        },
-        {
-          "source": "(direct)",
-          "users": 25503
-        },
-        {
-          "source": "google",
-          "users": 11179
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 3488
-        },
-        {
-          "source": "(not set)",
-          "users": 1487
-        },
-        {
-          "source": "facebook",
-          "users": 1403
-        },
-        {
-          "source": "facebook.com",
-          "users": 1143
-        },
-        {
-          "source": "t.co",
-          "users": 859
-        },
-        {
-          "source": "newsbreak",
-          "users": 775
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 771
-        },
-        {
-          "source": "reddit.com",
-          "users": 678
-        },
-        {
-          "source": "news.google.com",
-          "users": 573
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 487
-        },
-        {
-          "source": "newsshowcase",
-          "users": 450
-        }
-      ],
-      "authors": [
-        {
-          "author": "Emily Danner",
-          "users": "15808",
-          "views": "17078"
-        },
-        {
-          "author": "David Zimmermann",
-          "users": "5655",
-          "views": "5914"
-        },
-        {
-          "author": "Callie Patteson",
-          "users": "5454",
-          "views": "5594"
-        },
-        {
-          "author": "Molly Parks",
-          "users": "5431",
-          "views": "5723"
-        },
-        {
-          "author": "Timothy Nerozzi",
-          "users": "4614",
-          "views": "4696"
-        },
-        {
-          "author": "Mackenzie Chase",
-          "users": "2695",
-          "views": "2806"
-        },
-        {
-          "author": "Emily Hallas",
-          "users": "2606",
-          "views": "2671"
-        },
-        {
-          "author": "Carlos Durán",
-          "users": "2366",
-          "views": "2429"
-        },
-        {
-          "author": "Gabe Einhorn",
-          "users": "2148",
-          "views": "2209"
-        },
-        {
-          "author": "David Harsanyi",
-          "users": "1852",
-          "views": "1915"
-        }
-      ],
-      "articles": [
-        {
-          "title": "December Supplemental Security direct payment up to $994 goes out in 10 days",
-          "users": "10575",
-          "views": "11426"
-        },
-        {
-          "title": "December Social Security direct payment worth up to $994 goes out in 9 days",
-          "users": "8417",
-          "views": "9424"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "6523",
-          "views": "12120"
-        },
-        {
-          "title": "The 31 Democrats and two Republicans who voted against permitting reform in the Senate",
-          "users": "5450",
-          "views": "5590"
-        },
-        {
-          "title": "US, Russia, and China can all agree on one thing: The UN should stay out of its business",
-          "users": "4941",
-          "views": "5062"
-        },
-        {
-          "title": "Third round of November Social Security payments goes out in four days",
-          "users": "3787",
-          "views": "4102"
-        },
-        {
-          "title": "Why Kamala Harris will never again be the Democratic nominee",
-          "users": "2671",
-          "views": "2797"
-        },
-        {
-          "title": "An election wake-up call for people of faith",
-          "users": "2489",
-          "views": "2585"
-        },
-        {
-          "title": "A national popular vote would destroy the US",
-          "users": "2372",
-          "views": "2582"
-        },
-        {
-          "title": "Why does ESPN allow Stephen A. Smith to make racist and bigoted comments about white athletes?",
-          "users": "2366",
-          "views": "2446"
-        },
-        {
-          "title": "A man yelled Holocaust jokes in my face in New York. I’m not taking off my kippah",
-          "users": "2345",
-          "views": "2444"
-        },
-        {
-          "title": "Delaware unlikely to win back its lost second House seat",
-          "users": "2303",
-          "views": "2375"
-        },
-        {
-          "title": "Clayton says public should expect tech disruptions amid upgrades but remain ‘resilient’",
-          "users": "2030",
-          "views": "2136"
-        },
-        {
-          "title": "Third round of November Social Security payments goes out in 3 days",
-          "users": "1857",
-          "views": "2099"
-        },
-        {
-          "title": "A national popular vote would destroy the United States",
-          "users": "1852",
-          "views": "1915"
-        }
-      ],
-      "sections": [
-        {
-          "section": "Finance and Economy",
-          "users": "14339",
-          "views": "15392"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "10378",
-          "views": "11038"
-        },
-        {
-          "section": "Energy and Environment",
-          "users": "7337",
-          "views": "7622"
-        },
-        {
-          "section": "World",
-          "users": "4690",
-          "views": "4779"
-        },
-        {
-          "section": "White House",
-          "users": "3949",
-          "views": "4079"
-        },
-        {
-          "section": "Beltway Confidential",
-          "users": "2941",
-          "views": "3038"
-        },
-        {
-          "section": "News",
-          "users": "2815",
-          "views": "2974"
-        },
-        {
-          "section": "Justice",
-          "users": "2535",
-          "views": "2628"
-        },
-        {
-          "section": "House",
-          "users": "2260",
-          "views": "2364"
-        },
-        {
-          "section": "In Focus",
-          "users": "2134",
-          "views": "2215"
-        }
-      ]
-    },
     {
       "date": "20261123",
       "totalUsers": 193358,
@@ -1519,253 +1267,505 @@
     },
     {
       "date": "20261128",
-      "totalUsers": 229667,
-      "newUsers": 131027,
-      "pageviews": 212483,
-      "sessions": 248172,
-      "bounceRate": 0.7608835807423884,
-      "averageSessionDuration": 44.855382893916314,
+      "totalUsers": 261095,
+      "newUsers": 150018,
+      "pageviews": 243887,
+      "sessions": 272956,
+      "bounceRate": 0.7551620041325342,
+      "averageSessionDuration": 81.54674150044329,
       "referrers": [
         {
-          "source": "(not set)",
-          "users": 103279
+          "source": "newsbreak.com",
+          "users": 93056
         },
         {
           "source": "(direct)",
-          "users": 69484
-        },
-        {
-          "source": "newsbreak.com",
-          "users": 23312
-        },
-        {
-          "source": "google",
-          "users": 10610
+          "users": 84471
         },
         {
           "source": "smartnews.com",
-          "users": 7926
+          "users": 43717
         },
         {
-          "source": "",
-          "users": 2647
+          "source": "google",
+          "users": 14749
+        },
+        {
+          "source": "(not set)",
+          "users": 3423
         },
         {
           "source": "t.co",
-          "users": 2562
-        },
-        {
-          "source": "facebook.com",
-          "users": 1544
-        },
-        {
-          "source": "(data not available)",
-          "users": 1457
+          "users": 3256
         },
         {
           "source": "realclearpolitics.com",
-          "users": 903
+          "users": 3070
         },
         {
-          "source": "newsbreak",
-          "users": 850
+          "source": "facebook.com",
+          "users": 1662
         },
         {
           "source": "powerlineblog.com",
-          "users": 835
+          "users": 1644
         },
         {
-          "source": "m.facebook.com",
-          "users": 834
+          "source": "newsbreak",
+          "users": 1474
         },
         {
           "source": "deployer",
-          "users": 810
+          "users": 1377
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 913
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 900
         },
         {
           "source": "msn.com",
-          "users": 727
+          "users": 797
+        },
+        {
+          "source": "go.bsky.app",
+          "users": 624
         }
       ],
       "authors": [
         {
+          "author": "Adisa Hargett-Robinson",
+          "users": "31649",
+          "views": "25463"
+        },
+        {
           "author": "Jeff Monassebian",
-          "users": "29283",
-          "views": "29556"
+          "users": "30407",
+          "views": "30710"
         },
         {
           "author": "Christine Valora",
-          "users": "24355",
-          "views": "21706"
-        },
-        {
-          "author": "Adisa Hargett-Robinson",
-          "users": "18381",
-          "views": "12801"
-        },
-        {
-          "author": "Anna Giaritelli",
-          "users": "9640",
-          "views": "706"
+          "users": "27616",
+          "views": "24684"
         },
         {
           "author": "Associated Press",
-          "users": "8647",
-          "views": "8969"
+          "users": "14302",
+          "views": "14605"
+        },
+        {
+          "author": "Anna Giaritelli",
+          "users": "9958",
+          "views": "744"
         },
         {
           "author": "Zachary Faria",
-          "users": "6450",
-          "views": "5898"
+          "users": "6716",
+          "views": "6120"
         },
         {
           "author": "Mia Cathell",
-          "users": "6265",
-          "views": "5961"
+          "users": "6525",
+          "views": "6176"
         },
         {
           "author": "Byron York",
-          "users": "6213",
-          "views": "88"
+          "users": "6446",
+          "views": "89"
         },
         {
           "author": "David Zimmermann",
-          "users": "6167",
-          "views": "3618"
+          "users": "6421",
+          "views": "3782"
         },
         {
           "author": "Ramsey Touchberry",
-          "users": "5535",
-          "views": "5546"
+          "users": "5726",
+          "views": "5746"
         }
       ],
       "articles": [
         {
           "title": "Shame on NBC. Shame on us if we stay silent",
-          "users": "29501",
-          "views": "30235"
-        },
-        {
-          "title": "Iowa Democrat resigns state House seat he won after exiting race, triggering special election",
-          "users": "21025",
-          "views": "21628"
+          "users": "30664",
+          "views": "31460"
         },
         {
           "title": "December Supplemental Security direct payment worth up to $994 goes out in three days",
-          "users": "11916",
-          "views": "12382"
+          "users": "24001",
+          "views": "25018"
         },
         {
-          "title": "Optics of Mullin's Middle East trip raise questions about DHS priorities",
-          "users": "8967",
-          "views": "9619"
+          "title": "Iowa Democrat resigns state House seat he won after exiting race, triggering special election",
+          "users": "23953",
+          "views": "24604"
         },
         {
           "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-          "users": "8693",
-          "views": "9121"
+          "users": "14233",
+          "views": "14778"
         },
         {
-          "title": "For critics, Trump presidency enters new walls-closing-in stage",
-          "users": "6359",
-          "views": "6774"
+          "title": "Optics of Mullin's Middle East trip raise questions about DHS priorities",
+          "users": "9217",
+          "views": "9900"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "6351",
-          "views": "11697"
+          "users": "6665",
+          "views": "12379"
         },
         {
-          "title": "‘Intensive’ release program under Spanberger has inmates at supermax prison performing coloring activities",
-          "users": "5846",
-          "views": "5961"
-        },
-        {
-          "title": "House Democrat previews plans to investigate ICE: ‘Abolishing ICE doesn’t fix the problem’",
-          "users": "5190",
-          "views": "5447"
+          "title": "For critics, Trump presidency enters new walls-closing-in stage",
+          "users": "6581",
+          "views": "7028"
         },
         {
           "title": "December Social Security direct payment goes out in six days",
-          "users": "4982",
-          "views": "5654"
+          "users": "6221",
+          "views": "7024"
         },
         {
-          "title": "Emboldened Democrats target law-abiding citizens, not criminals, with gun control",
-          "users": "4873",
-          "views": "4995"
+          "title": "‘Intensive’ release program under Spanberger has inmates at supermax prison performing coloring activities",
+          "users": "6055",
+          "views": "6176"
+        },
+        {
+          "title": "House Democrat previews plans to investigate ICE: ‘Abolishing ICE doesn’t fix the problem’",
+          "users": "5366",
+          "views": "5645"
         },
         {
           "title": "Why, after losing 700,000 men in Ukraine, Russians aren’t revolting",
-          "users": "4805",
-          "views": "4953"
+          "users": "5154",
+          "views": "5315"
+        },
+        {
+          "title": "Emboldened Democrats target law-abiding citizens, not criminals, with gun control",
+          "users": "5052",
+          "views": "5177"
         },
         {
           "title": "Mamdani touts support for Delivery Protection Act on Black Friday",
-          "users": "4073",
-          "views": "4421"
+          "users": "4240",
+          "views": "4602"
         },
         {
           "title": "ICE detains Salvadoran six days after $1 million lottery win",
-          "users": "3407",
-          "views": "3568"
+          "users": "3862",
+          "views": "4043"
         },
         {
           "title": "Donald Trump",
-          "users": "3352",
-          "views": "100"
+          "users": "3611",
+          "views": "108"
         }
       ],
       "sections": [
         {
           "section": "Op-Eds",
-          "users": "37933",
-          "views": "40533"
+          "users": "39568",
+          "views": "42389"
         },
         {
           "section": "news",
-          "users": "30197",
+          "users": "32748",
           "views": "0"
         },
         {
-          "section": "State",
-          "users": "21350",
-          "views": "22102"
+          "section": "News",
+          "users": "24605",
+          "views": "25571"
         },
         {
-          "section": "News",
-          "users": "12566",
-          "views": "12914"
+          "section": "State",
+          "users": "24453",
+          "views": "25092"
         },
         {
           "section": "World",
-          "users": "11465",
-          "views": "12119"
+          "users": "17295",
+          "views": "17961"
         },
         {
           "section": "House",
-          "users": "9138",
-          "views": "9607"
+          "users": "9382",
+          "views": "9888"
         },
         {
           "section": "daily-memo",
-          "users": "6094",
+          "users": "6323",
           "views": "0"
         },
         {
           "section": "Crime",
-          "users": "5852",
-          "views": "5969"
+          "users": "6158",
+          "views": "6185"
         },
         {
           "section": "In Focus",
-          "users": "5558",
-          "views": "5756"
+          "users": "5768",
+          "views": "5972"
         },
         {
           "section": "Immigration",
-          "users": "4154",
-          "views": "4341"
+          "users": "4611",
+          "views": "4820"
+        }
+      ]
+    },
+    {
+      "date": "20261129",
+      "totalUsers": 299569,
+      "newUsers": 171717,
+      "pageviews": 324997,
+      "sessions": 320435,
+      "bounceRate": 0.7312871565216035,
+      "averageSessionDuration": 41.290971755629066,
+      "referrers": [
+        {
+          "source": "(not set)",
+          "users": 139195
+        },
+        {
+          "source": "(direct)",
+          "users": 74858
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 53924
+        },
+        {
+          "source": "google",
+          "users": 22289
+        },
+        {
+          "source": "smartnews.com",
+          "users": 6289
+        },
+        {
+          "source": "",
+          "users": 2693
+        },
+        {
+          "source": "newsbreak",
+          "users": 1955
+        },
+        {
+          "source": "(data not available)",
+          "users": 1673
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 851
+        },
+        {
+          "source": "facebook.com",
+          "users": 828
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 708
+        },
+        {
+          "source": "(other)",
+          "users": 592
+        },
+        {
+          "source": "t.co",
+          "users": 578
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 545
+        },
+        {
+          "source": "bing",
+          "users": 498
+        }
+      ],
+      "authors": [
+        {
+          "author": "Adisa Hargett-Robinson",
+          "users": "110727",
+          "views": "67839"
+        },
+        {
+          "author": "Christine Valora",
+          "users": "49330",
+          "views": "52740"
+        },
+        {
+          "author": "Associated Press",
+          "users": "12709",
+          "views": "12700"
+        },
+        {
+          "author": "Brady Knox",
+          "users": "10182",
+          "views": "8203"
+        },
+        {
+          "author": "Mackenzie Chase",
+          "users": "9450",
+          "views": "8554"
+        },
+        {
+          "author": "Jeff Monassebian",
+          "users": "8563",
+          "views": "7954"
+        },
+        {
+          "author": "William Pollack",
+          "users": "7665",
+          "views": "5200"
+        },
+        {
+          "author": "Carter Schroppe",
+          "users": "4250",
+          "views": "3288"
+        },
+        {
+          "author": "Washington Examiner",
+          "users": "3567",
+          "views": "2845"
+        },
+        {
+          "author": "Mia Cathell",
+          "users": "3049",
+          "views": "2676"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Iowa Democrat resigns state House seat he won after exiting race, triggering special election",
+          "users": "48831",
+          "views": "52887"
+        },
+        {
+          "title": "December Supplemental Security direct payment worth up to $994 goes out in three days",
+          "users": "45594",
+          "views": "48653"
+        },
+        {
+          "title": "December Social Security direct payment goes out in six days",
+          "users": "33949",
+          "views": "37434"
+        },
+        {
+          "title": "First round of December Social Security payments goes out in 10 days",
+          "users": "14598",
+          "views": "16601"
+        },
+        {
+          "title": "December Supplemental Security direct payment worth up to $994 goes out in 2 days",
+          "users": "14496",
+          "views": "15458"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "users": "11969",
+          "views": "12651"
+        },
+        {
+          "title": "Shame on NBC. Shame on us if we stay silent",
+          "users": "8617",
+          "views": "8806"
+        },
+        {
+          "title": "America’s freedom won’t disappear overnight. It will die by a thousand cuts",
+          "users": "7709",
+          "views": "8082"
+        },
+        {
+          "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn’t call her during midterms: ‘I won’t forget it’",
+          "users": "6772",
+          "views": "6971"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "6631",
+          "views": "12057"
+        },
+        {
+          "title": "Nikki Haley: GOP doesn’t want to go back to the days before Trump",
+          "users": "4846",
+          "views": "4991"
+        },
+        {
+          "title": "First round of December Social Security payments goes out in 11 days",
+          "users": "3933",
+          "views": "4211"
+        },
+        {
+          "title": "Donald Trump",
+          "users": "3195",
+          "views": "168"
+        },
+        {
+          "title": "Blue-state governor tells constituents to set up Trump Accounts for their children",
+          "users": "3156",
+          "views": "3343"
+        },
+        {
+          "title": "The midterm elections weren’t stolen — Republicans earned that defeat",
+          "users": "2994",
+          "views": "3147"
+        }
+      ],
+      "sections": [
+        {
+          "section": "News",
+          "users": "63406",
+          "views": "67867"
+        },
+        {
+          "section": "news",
+          "users": "59396",
+          "views": "0"
+        },
+        {
+          "section": "State",
+          "users": "48596",
+          "views": "52806"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "18760",
+          "views": "19864"
+        },
+        {
+          "section": "World",
+          "users": "12742",
+          "views": "13432"
+        },
+        {
+          "section": "Presidential",
+          "users": "6075",
+          "views": "6163"
+        },
+        {
+          "section": "op-eds",
+          "users": "5049",
+          "views": "0"
+        },
+        {
+          "section": "Congressional",
+          "users": "4931",
+          "views": "5084"
+        },
+        {
+          "section": "In Focus",
+          "users": "4255",
+          "views": "4439"
+        },
+        {
+          "section": "policy",
+          "users": "4033",
+          "views": "0"
         }
       ]
     }
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 41,
+    "uniqueAuthors": 40,
     "uniqueSections": 26,
     "sampleAuthors": [
       "Emily Danner",
-      "David Zimmermann",
-      "Callie Patteson",
       "Molly Parks",
-      "Timothy Nerozzi"
+      "Christian Datoc",
+      "Christopher Tremoglie",
+      "Mary Marslender"
     ],
     "sampleSections": [
-      "Finance and Economy",
+      "News",
       "Op-Eds",
-      "Energy and Environment",
-      "World",
-      "White House"
+      "Beltway Confidential",
+      "National Security",
+      "In Focus"
     ]
   }
 }

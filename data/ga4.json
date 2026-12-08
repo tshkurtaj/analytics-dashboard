@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-07T20:43:20.856Z",
+  "updatedAt": "2026-12-08T19:28:55.377Z",
   "range": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-01",
+    "end": "2026-12-07"
   },
   "rows": [
-    {
-      "date": "20261130",
-      "totalUsers": 175196,
-      "newUsers": 94536,
-      "pageviews": 193464,
-      "sessions": 186522,
-      "bounceRate": 0.6658410267957667,
-      "averageSessionDuration": 134.6321710296748,
-      "referrers": [
-        {
-          "source": "(direct)",
-          "users": 54704
-        },
-        {
-          "source": "newsbreak.com",
-          "users": 50119
-        },
-        {
-          "source": "smartnews.com",
-          "users": 37291
-        },
-        {
-          "source": "google",
-          "users": 13882
-        },
-        {
-          "source": "(not set)",
-          "users": 2331
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 2025
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 2000
-        },
-        {
-          "source": "t.co",
-          "users": 1783
-        },
-        {
-          "source": "facebook.com",
-          "users": 1000
-        },
-        {
-          "source": "deployer",
-          "users": 931
-        },
-        {
-          "source": "newsbreak",
-          "users": 844
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 791
-        },
-        {
-          "source": "twitter",
-          "users": 762
-        },
-        {
-          "source": "bing",
-          "users": 630
-        },
-        {
-          "source": "reddit.com",
-          "users": 449
-        }
-      ],
-      "authors": [
-        {
-          "author": "Adisa Hargett-Robinson",
-          "users": "33665",
-          "views": "17784"
-        },
-        {
-          "author": "Brady Knox",
-          "users": "20053",
-          "views": "19330"
-        },
-        {
-          "author": "Christopher Tremoglie",
-          "users": "11542",
-          "views": "11123"
-        },
-        {
-          "author": "Christine Valora",
-          "users": "10572",
-          "views": "10583"
-        },
-        {
-          "author": "Washington Examiner",
-          "users": "10193",
-          "views": "6364"
-        },
-        {
-          "author": "Jeff Monassebian",
-          "users": "4532",
-          "views": "4448"
-        },
-        {
-          "author": "Carter Schroppe",
-          "users": "3448",
-          "views": "1557"
-        },
-        {
-          "author": "Sophia Bangura",
-          "users": "3417",
-          "views": "2958"
-        },
-        {
-          "author": "Hudson Crozier",
-          "users": "3394",
-          "views": "2226"
-        },
-        {
-          "author": "Kimberly Ross",
-          "users": "3371",
-          "views": "3186"
-        }
-      ],
-      "articles": [
-        {
-          "title": "December Supplemental Security direct payment worth up to $994 goes out in 2 days",
-          "users": "13080",
-          "views": "13832"
-        },
-        {
-          "title": "If Summer Lee believes the US is stolen land, she should give her property to a Native American",
-          "users": "10187",
-          "views": "10416"
-        },
-        {
-          "title": "Iowa Democrat resigns state House seat he won after exiting race, triggering special election",
-          "users": "10163",
-          "views": "10583"
-        },
-        {
-          "title": "Debbie Dingell reveals Gavin Newsom was only 2028 hopeful who didn’t call her during midterms: ‘I won’t forget it’",
-          "users": "9982",
-          "views": "10175"
-        },
-        {
-          "title": "Minnesota’s paid leave disaster",
-          "users": "9421",
-          "views": "9894"
-        },
-        {
-          "title": "First round of December Social Security payments goes out in 10 days",
-          "users": "9133",
-          "views": "10414"
-        },
-        {
-          "title": "Debbie Dingell reveals Newsom was only 2028 hopeful who didn’t call her during midterm elections: ‘I won’t forget it’",
-          "users": "8440",
-          "views": "8696"
-        },
-        {
-          "title": "December Social Security direct payment goes out in six days",
-          "users": "7863",
-          "views": "8740"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7768",
-          "views": "15460"
-        },
-        {
-          "title": "Shame on NBC. Shame on us if we stay silent",
-          "users": "4541",
-          "views": "4633"
-        },
-        {
-          "title": "The midterm elections weren’t stolen — Republicans earned that defeat",
-          "users": "3368",
-          "views": "3476"
-        },
-        {
-          "title": "December Supplemental Security direct payment worth up to $994 goes out in three days",
-          "users": "2743",
-          "views": "2946"
-        },
-        {
-          "title": "America’s freedom won’t disappear overnight. It will die by a thousand cuts",
-          "users": "2708",
-          "views": "2822"
-        },
-        {
-          "title": "What to know about the new Social Security law that helps you decide when to start claiming",
-          "users": "2422",
-          "views": "2568"
-        },
-        {
-          "title": "Donald Trump",
-          "users": "2139",
-          "views": "95"
-        }
-      ],
-      "sections": [
-        {
-          "section": "news",
-          "users": "31097",
-          "views": "0"
-        },
-        {
-          "section": "Presidential",
-          "users": "17952",
-          "views": "18456"
-        },
-        {
-          "section": "News",
-          "users": "16791",
-          "views": "17885"
-        },
-        {
-          "section": "Beltway Confidential",
-          "users": "11073",
-          "views": "11837"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "10416",
-          "views": "10992"
-        },
-        {
-          "section": "State",
-          "users": "10210",
-          "views": "10596"
-        },
-        {
-          "section": "In Focus",
-          "users": "6478",
-          "views": "6776"
-        },
-        {
-          "section": "opinion",
-          "users": "6447",
-          "views": "0"
-        },
-        {
-          "section": "Editorials",
-          "users": "6068",
-          "views": "6364"
-        },
-        {
-          "section": "policy",
-          "users": "4402",
-          "views": "0"
-        }
-      ]
-    },
     {
       "date": "20261201",
       "totalUsers": 168240,
@@ -1768,6 +1516,258 @@
           "views": "2163"
         }
       ]
+    },
+    {
+      "date": "20261207",
+      "totalUsers": 159605,
+      "newUsers": 84063,
+      "pageviews": 187734,
+      "sessions": 171939,
+      "bounceRate": 0.6491546420532863,
+      "averageSessionDuration": 120.7284412810706,
+      "referrers": [
+        {
+          "source": "newsbreak.com",
+          "users": 57469
+        },
+        {
+          "source": "(direct)",
+          "users": 40856
+        },
+        {
+          "source": "smartnews.com",
+          "users": 24985
+        },
+        {
+          "source": "google",
+          "users": 10967
+        },
+        {
+          "source": "reddit.com",
+          "users": 3561
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 2305
+        },
+        {
+          "source": "(not set)",
+          "users": 1706
+        },
+        {
+          "source": "deployer",
+          "users": 1388
+        },
+        {
+          "source": "twitter",
+          "users": 1271
+        },
+        {
+          "source": "t.co",
+          "users": 1261
+        },
+        {
+          "source": "newsbreak",
+          "users": 1129
+        },
+        {
+          "source": "facebook.com",
+          "users": 1042
+        },
+        {
+          "source": "bing",
+          "users": 945
+        },
+        {
+          "source": "facebook",
+          "users": 882
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 848
+        }
+      ],
+      "authors": [
+        {
+          "author": "Britta Miller",
+          "users": "18975",
+          "views": "10875"
+        },
+        {
+          "author": "Christine Valora",
+          "users": "18594",
+          "views": "19287"
+        },
+        {
+          "author": "Michael Levin",
+          "users": "10102",
+          "views": "9868"
+        },
+        {
+          "author": "Molly Parks",
+          "users": "8502",
+          "views": "7327"
+        },
+        {
+          "author": "Zach Halaschak",
+          "users": "5994",
+          "views": "2886"
+        },
+        {
+          "author": "Jon Miltimore",
+          "users": "5703",
+          "views": "4843"
+        },
+        {
+          "author": "Emily Hallas",
+          "users": "5357",
+          "views": "2307"
+        },
+        {
+          "author": "Claire Carter",
+          "users": "4405",
+          "views": "2586"
+        },
+        {
+          "author": "Anna Giaritelli",
+          "users": "3960",
+          "views": "3259"
+        },
+        {
+          "author": "Sophia Bangura",
+          "users": "3455",
+          "views": "2766"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Kristi Noem divorce finalized months after husband photo scandal and DHS firing",
+          "users": "18061",
+          "views": "19243"
+        },
+        {
+          "title": "The real reason why they took down John Wayne’s name",
+          "users": "10107",
+          "views": "10503"
+        },
+        {
+          "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 25 days",
+          "users": "8883",
+          "views": "9380"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "7813",
+          "views": "15011"
+        },
+        {
+          "title": "Trump says troops will have to be removed from Asia, Europe, and Africa if Democrats ‘force a Shutdown’",
+          "users": "6298",
+          "views": "6604"
+        },
+        {
+          "title": "Minnesota’s paid leave law is proving its critics right",
+          "users": "5733",
+          "views": "5970"
+        },
+        {
+          "title": "First round of December Social Security goes out in three days",
+          "users": "3844",
+          "views": "4465"
+        },
+        {
+          "title": "January Supplemental Security Income payment out in 25 days",
+          "users": "3482",
+          "views": "3992"
+        },
+        {
+          "title": "Democrats will rewrite the tax code, Schumer says in speech on his agenda",
+          "users": "3143",
+          "views": "3272"
+        },
+        {
+          "title": "From JD Vance, a preview of 2028",
+          "users": "2988",
+          "views": "3323"
+        },
+        {
+          "title": "Democrats won on affordability. Now they want to take over your healthcare",
+          "users": "2952",
+          "views": "3047"
+        },
+        {
+          "title": "Democrats will rewrite the tax code, Schumer says in speech laying out agenda",
+          "users": "2834",
+          "views": "2885"
+        },
+        {
+          "title": "Donald Trump",
+          "users": "2781",
+          "views": "497"
+        },
+        {
+          "title": "Texas Republicans and Democrats demand DHS and DOJ repay state billions for border crisis",
+          "users": "2309",
+          "views": "2348"
+        },
+        {
+          "title": "US company says it has run more than 100 field tests of military exoskeleton in Ukraine",
+          "users": "2276",
+          "views": "2339"
+        }
+      ],
+      "sections": [
+        {
+          "section": "News",
+          "users": "28676",
+          "views": "30149"
+        },
+        {
+          "section": "news",
+          "users": "22222",
+          "views": "0"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "20291",
+          "views": "21563"
+        },
+        {
+          "section": "policy",
+          "users": "12817",
+          "views": "0"
+        },
+        {
+          "section": "White House",
+          "users": "11480",
+          "views": "12075"
+        },
+        {
+          "section": "Faith, Freedom, and Self-Reliance",
+          "users": "4698",
+          "views": "4859"
+        },
+        {
+          "section": "op-eds",
+          "users": "4087",
+          "views": "0"
+        },
+        {
+          "section": "opinion",
+          "users": "3948",
+          "views": "0"
+        },
+        {
+          "section": "Finance and Economy",
+          "users": "3393",
+          "views": "3482"
+        },
+        {
+          "section": "Immigration",
+          "users": "3077",
+          "views": "3180"
+        }
+      ]
     }
   ],
   "meta": {
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 32,
-    "uniqueSections": 22,
+    "uniqueAuthors": 29,
+    "uniqueSections": 20,
     "sampleAuthors": [
-      "Adisa Hargett-Robinson",
-      "Brady Knox",
       "Christopher Tremoglie",
-      "Christine Valora",
-      "Washington Examiner"
+      "Mackenzie Chase",
+      "Callie Patteson",
+      "Kaelan Deese",
+      "Rena Rowe"
     ],
     "sampleSections": [
       "news",
-      "Presidential",
-      "News",
+      "House",
       "Beltway Confidential",
-      "Op-Eds"
+      "Justice",
+      "policy"
     ]
   }
 }

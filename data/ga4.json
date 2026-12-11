@@ -1,514 +1,10 @@
 {
-  "updatedAt": "2026-12-09T22:22:59.632Z",
+  "updatedAt": "2026-12-11T00:01:28.561Z",
   "range": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-04",
+    "end": "2026-12-10"
   },
   "rows": [
-    {
-      "date": "20261202",
-      "totalUsers": 228314,
-      "newUsers": 114024,
-      "pageviews": 241916,
-      "sessions": 248567,
-      "bounceRate": 0.720622608793605,
-      "averageSessionDuration": 119.05936735422242,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 81928
-        },
-        {
-          "source": "(direct)",
-          "users": 57933
-        },
-        {
-          "source": "smartnews.com",
-          "users": 41024
-        },
-        {
-          "source": "google",
-          "users": 13668
-        },
-        {
-          "source": "newsbreak",
-          "users": 4543
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 4121
-        },
-        {
-          "source": "(not set)",
-          "users": 3309
-        },
-        {
-          "source": "news.google.com",
-          "users": 2106
-        },
-        {
-          "source": "t.co",
-          "users": 2050
-        },
-        {
-          "source": "facebook.com",
-          "users": 1628
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 1281
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 1088
-        },
-        {
-          "source": "(data not available)",
-          "users": 1017
-        },
-        {
-          "source": "bing",
-          "users": 959
-        },
-        {
-          "source": "deployer",
-          "users": 880
-        }
-      ],
-      "authors": [
-        {
-          "author": "Britta Miller",
-          "users": "32368",
-          "views": "30283"
-        },
-        {
-          "author": "Callie Patteson",
-          "users": "28339",
-          "views": "25556"
-        },
-        {
-          "author": "Mia Cathell",
-          "users": "12643",
-          "views": "12696"
-        },
-        {
-          "author": "Brady Knox",
-          "users": "11969",
-          "views": "10424"
-        },
-        {
-          "author": "Rena Rowe",
-          "users": "9039",
-          "views": "5339"
-        },
-        {
-          "author": "Mackenzie Chase",
-          "users": "8588",
-          "views": "8132"
-        },
-        {
-          "author": "Kaelan Deese",
-          "users": "7818",
-          "views": "6352"
-        },
-        {
-          "author": "Christopher Tremoglie",
-          "users": "6036",
-          "views": "5538"
-        },
-        {
-          "author": "David Zimmermann",
-          "users": "5202",
-          "views": "2729"
-        },
-        {
-          "author": "Claire Carter",
-          "users": "4964",
-          "views": "3245"
-        }
-      ],
-      "articles": [
-        {
-          "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 29 days",
-          "users": "27084",
-          "views": "28618"
-        },
-        {
-          "title": "The 46 Democrats who joined Republicans to pass permitting reform in the House",
-          "users": "24188",
-          "views": "25412"
-        },
-        {
-          "title": "DOJ mistake opens new front in Ilhan Omar search warrant fight",
-          "users": "10648",
-          "views": "11382"
-        },
-        {
-          "title": "Why is the United States suddenly so interested in Azerbaijan?",
-          "users": "10408",
-          "views": "10742"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7721",
-          "views": "15173"
-        },
-        {
-          "title": "Here are the 12 Senate Democrats who voted against Schumer",
-          "users": "4908",
-          "views": "5164"
-        },
-        {
-          "title": "An outrageous delay of justice in the Nidal Hasan case",
-          "users": "4624",
-          "views": "4943"
-        },
-        {
-          "title": "Mike Johnson says he’ll vote 15 times to release Epstein files: ‘That’s what we believe in’",
-          "users": "4596",
-          "views": "4670"
-        },
-        {
-          "title": "Tehran says it can outlast Trump. Its bread policy tells another story",
-          "users": "4544",
-          "views": "4687"
-        },
-        {
-          "title": "Judge fighting Trump DOJ in golf course case hit with misconduct complaint",
-          "users": "4314",
-          "views": "4415"
-        },
-        {
-          "title": "The 46 House Democrats who joined Republicans to pass permitting reform",
-          "users": "4102",
-          "views": "4789"
-        },
-        {
-          "title": "Sorry, progressives, you will never beat basic economics",
-          "users": "3910",
-          "views": "4260"
-        },
-        {
-          "title": "Spain’s voters ousted Pedro Sanchez. Now Washington must block his great escape",
-          "users": "3804",
-          "views": "3943"
-        },
-        {
-          "title": "Donald Trump",
-          "users": "3387",
-          "views": "99"
-        },
-        {
-          "title": "US sanctions strategy to ruin Iranian lifelines through 100 days has regime facing ‘end of an era’",
-          "users": "3023",
-          "views": "3092"
-        }
-      ],
-      "sections": [
-        {
-          "section": "News",
-          "users": "27624",
-          "views": "29036"
-        },
-        {
-          "section": "news",
-          "users": "25576",
-          "views": "0"
-        },
-        {
-          "section": "Energy and Environment",
-          "users": "23795",
-          "views": "25621"
-        },
-        {
-          "section": "Justice",
-          "users": "19114",
-          "views": "20477"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "13898",
-          "views": "15400"
-        },
-        {
-          "section": "Foreign Policy",
-          "users": "9082",
-          "views": "9489"
-        },
-        {
-          "section": "policy",
-          "users": "8035",
-          "views": "0"
-        },
-        {
-          "section": "Beltway Confidential",
-          "users": "7967",
-          "views": "8649"
-        },
-        {
-          "section": "House",
-          "users": "7122",
-          "views": "7330"
-        },
-        {
-          "section": "Defense",
-          "users": "4901",
-          "views": "5074"
-        }
-      ]
-    },
-    {
-      "date": "20261203",
-      "totalUsers": 354368,
-      "newUsers": 262697,
-      "pageviews": 207730,
-      "sessions": 373405,
-      "bounceRate": 0.8256156184303906,
-      "averageSessionDuration": 68.68093229460237,
-      "referrers": [
-        {
-          "source": "(direct)",
-          "users": 211041
-        },
-        {
-          "source": "newsbreak.com",
-          "users": 53511
-        },
-        {
-          "source": "smartnews.com",
-          "users": 44680
-        },
-        {
-          "source": "google",
-          "users": 12168
-        },
-        {
-          "source": "reddit.com",
-          "users": 5640
-        },
-        {
-          "source": "(not set)",
-          "users": 4766
-        },
-        {
-          "source": "newsbreak",
-          "users": 2416
-        },
-        {
-          "source": "t.co",
-          "users": 2094
-        },
-        {
-          "source": "facebook.com",
-          "users": 1612
-        },
-        {
-          "source": "flipboard",
-          "users": 1565
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 1252
-        },
-        {
-          "source": "deployer",
-          "users": 998
-        },
-        {
-          "source": "bing",
-          "users": 993
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 795
-        },
-        {
-          "source": "(data not available)",
-          "users": 669
-        }
-      ],
-      "authors": [
-        {
-          "author": "Jeffrey Lax",
-          "users": "43717",
-          "views": "41478"
-        },
-        {
-          "author": "Gabrielle M. Etzel",
-          "users": "19248",
-          "views": "8954"
-        },
-        {
-          "author": "Brady Knox",
-          "users": "9714",
-          "views": "8355"
-        },
-        {
-          "author": "David Zimmermann",
-          "users": "8237",
-          "views": "7844"
-        },
-        {
-          "author": "Rena Rowe",
-          "users": "5664",
-          "views": "3272"
-        },
-        {
-          "author": "Kaelan Deese",
-          "users": "4049",
-          "views": "3015"
-        },
-        {
-          "author": "Emily Hallas",
-          "users": "3942",
-          "views": "2511"
-        },
-        {
-          "author": "Christian Datoc",
-          "users": "3863",
-          "views": "2491"
-        },
-        {
-          "author": "Mabinty Quarshie",
-          "users": "3862",
-          "views": "3543"
-        },
-        {
-          "author": "Zachary Faria",
-          "users": "3391",
-          "views": "2310"
-        }
-      ],
-      "articles": [
-        {
-          "title": "Fox News has a Laura Ingraham problem",
-          "users": "44029",
-          "views": "44867"
-        },
-        {
-          "title": "RFK Jr. blames Biden administration for loss of measles elimination status",
-          "users": "9400",
-          "views": "9721"
-        },
-        {
-          "title": "Ilhan Omar’s ex-husband received nearly $3 million in Medicaid payments",
-          "users": "7913",
-          "views": "7999"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7693",
-          "views": "15220"
-        },
-        {
-          "title": "Duffy refuses to pressure DHS to end ICE arrests at airports",
-          "users": "6586",
-          "views": "7213"
-        },
-        {
-          "title": "Why is the United States suddenly so interested in Azerbaijan?",
-          "users": "5674",
-          "views": "5860"
-        },
-        {
-          "title": "Donald Trump",
-          "users": "3452",
-          "views": "82"
-        },
-        {
-          "title": "America 250",
-          "users": "3320",
-          "views": "3567"
-        },
-        {
-          "title": "White House will review Jeffrey Epstein bill, but Trump doesn’t commit to signing it",
-          "users": "2758",
-          "views": "2824"
-        },
-        {
-          "title": "Nikki Haley wrote her own political obituary: The first woman president that wasn’t",
-          "users": "2338",
-          "views": "2363"
-        },
-        {
-          "title": "Ted Cruz predicts GOP will ‘abolish the IRS’ within five years",
-          "users": "2128",
-          "views": "2170"
-        },
-        {
-          "title": "An open display of eugenics: Canada pushes suicide on vulnerable citizens",
-          "users": "1993",
-          "views": "2063"
-        },
-        {
-          "title": "‘You better watch what you do’: Richard Blumenthal threatens the justices",
-          "users": "1908",
-          "views": "1952"
-        },
-        {
-          "title": "Democrats want to turn the Supreme Court into a Democratic Party organ",
-          "users": "1903",
-          "views": "1983"
-        },
-        {
-          "title": "Page not found",
-          "users": "1902",
-          "views": "131"
-        }
-      ],
-      "sections": [
-        {
-          "section": "Op-Eds",
-          "users": "48299",
-          "views": "50464"
-        },
-        {
-          "section": "news",
-          "users": "20144",
-          "views": "0"
-        },
-        {
-          "section": "policy",
-          "users": "15084",
-          "views": "0"
-        },
-        {
-          "section": "Healthcare",
-          "users": "8666",
-          "views": "8955"
-        },
-        {
-          "section": "Immigration",
-          "users": "7423",
-          "views": "8246"
-        },
-        {
-          "section": "Justice",
-          "users": "7201",
-          "views": "7742"
-        },
-        {
-          "section": "op-eds",
-          "users": "6542",
-          "views": "0"
-        },
-        {
-          "section": "Foreign Policy",
-          "users": "5694",
-          "views": "5871"
-        },
-        {
-          "section": "Senate",
-          "users": "5411",
-          "views": "5716"
-        },
-        {
-          "section": "Beltway Confidential",
-          "users": "4221",
-          "views": "4542"
-        }
-      ]
-    },
     {
       "date": "20261204",
       "totalUsers": 178994,
@@ -1768,6 +1264,510 @@
           "views": "3832"
         }
       ]
+    },
+    {
+      "date": "20261209",
+      "totalUsers": 312536,
+      "newUsers": 175482,
+      "pageviews": 284240,
+      "sessions": 335415,
+      "bounceRate": 0.8125933545011403,
+      "averageSessionDuration": 65.9631979721539,
+      "referrers": [
+        {
+          "source": "newsbreak.com",
+          "users": 144532
+        },
+        {
+          "source": "(direct)",
+          "users": 97824
+        },
+        {
+          "source": "smartnews.com",
+          "users": 33575
+        },
+        {
+          "source": "google",
+          "users": 12537
+        },
+        {
+          "source": "newsbreak",
+          "users": 2983
+        },
+        {
+          "source": "(not set)",
+          "users": 2478
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 2346
+        },
+        {
+          "source": "t.co",
+          "users": 2215
+        },
+        {
+          "source": "deployer",
+          "users": 1380
+        },
+        {
+          "source": "bing",
+          "users": 1250
+        },
+        {
+          "source": "facebook.com",
+          "users": 864
+        },
+        {
+          "source": "reddit.com",
+          "users": 634
+        },
+        {
+          "source": "duckduckgo",
+          "users": 633
+        },
+        {
+          "source": "msn.com",
+          "users": 604
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 590
+        }
+      ],
+      "authors": [
+        {
+          "author": "Emily Hallas",
+          "users": "106183",
+          "views": "107940"
+        },
+        {
+          "author": "Mackenzie Chase",
+          "users": "15924",
+          "views": "15041"
+        },
+        {
+          "author": "Anna Giaritelli",
+          "users": "7570",
+          "views": "6936"
+        },
+        {
+          "author": "Gabrielle M. Etzel",
+          "users": "5951",
+          "views": "5208"
+        },
+        {
+          "author": "Zach Halaschak",
+          "users": "5772",
+          "views": "5062"
+        },
+        {
+          "author": "Mia Cathell",
+          "users": "5438",
+          "views": "4671"
+        },
+        {
+          "author": "Timothy P. Carney",
+          "users": "5119",
+          "views": "3785"
+        },
+        {
+          "author": "Brady Knox",
+          "users": "4881",
+          "views": "3995"
+        },
+        {
+          "author": "Ian Prior",
+          "users": "4764",
+          "views": "4832"
+        },
+        {
+          "author": "Emzari Gelashvili",
+          "users": "4620",
+          "views": "4057"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Iran mandates shutdown to save energy after US economic warfare campaign",
+          "users": "104053",
+          "views": "106186"
+        },
+        {
+          "title": "Donald Trump",
+          "users": "41047",
+          "views": "472"
+        },
+        {
+          "title": "January Supplemental Security direct payment up to $1,029 goes out in 22 days",
+          "users": "13900",
+          "views": "14725"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "7736",
+          "views": "14762"
+        },
+        {
+          "title": "Mullin claimed Texas had not filed receipts to receive $7.5 billion reimbursement. Document shows otherwise",
+          "users": "6139",
+          "views": "6310"
+        },
+        {
+          "title": "Pelosi says Congress must pay the trillion-dollar bill for Medicare long-term care",
+          "users": "4899",
+          "views": "4991"
+        },
+        {
+          "title": "Democrats will rewrite the tax code, Schumer says in speech laying out agenda",
+          "users": "4782",
+          "views": "4881"
+        },
+        {
+          "title": "Democrats won on affordability. Now they want to take over your healthcare",
+          "users": "4766",
+          "views": "4870"
+        },
+        {
+          "title": "AOC has a problem with Christians",
+          "users": "4370",
+          "views": "4536"
+        },
+        {
+          "title": "Minnesota’s paid leave law is proving its critics right",
+          "users": "4091",
+          "views": "4203"
+        },
+        {
+          "title": "Joe Biden",
+          "users": "3819",
+          "views": "48"
+        },
+        {
+          "title": "House votes to kill Trump impeachment articles",
+          "users": "3653",
+          "views": "3764"
+        },
+        {
+          "title": "Barack Obama",
+          "users": "3521",
+          "views": "37"
+        },
+        {
+          "title": "Russia is stocking Kaliningrad for a siege. Russians already live in one",
+          "users": "3283",
+          "views": "3338"
+        },
+        {
+          "title": "Hillary Clinton",
+          "users": "2955",
+          "views": "13"
+        }
+      ],
+      "sections": [
+        {
+          "section": "Economy",
+          "users": "102404",
+          "views": "106214"
+        },
+        {
+          "section": "news",
+          "users": "18354",
+          "views": "0"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "17226",
+          "views": "18601"
+        },
+        {
+          "section": "News",
+          "users": "14283",
+          "views": "15181"
+        },
+        {
+          "section": "Immigration",
+          "users": "9372",
+          "views": "9669"
+        },
+        {
+          "section": "opinion",
+          "users": "7340",
+          "views": "0"
+        },
+        {
+          "section": "Beltway Confidential",
+          "users": "7226",
+          "views": "7529"
+        },
+        {
+          "section": "House",
+          "users": "7056",
+          "views": "7476"
+        },
+        {
+          "section": "Finance and Economy",
+          "users": "7028",
+          "views": "7236"
+        },
+        {
+          "section": "policy",
+          "users": "6778",
+          "views": "0"
+        }
+      ]
+    },
+    {
+      "date": "20261210",
+      "totalUsers": 182598,
+      "newUsers": 99282,
+      "pageviews": 171203,
+      "sessions": 197096,
+      "bounceRate": 0.813243292608678,
+      "averageSessionDuration": 42.20565175999513,
+      "referrers": [
+        {
+          "source": "(not set)",
+          "users": 86816
+        },
+        {
+          "source": "(direct)",
+          "users": 46622
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 34850
+        },
+        {
+          "source": "google",
+          "users": 3623
+        },
+        {
+          "source": "smartnews.com",
+          "users": 2803
+        },
+        {
+          "source": "newsbreak",
+          "users": 2027
+        },
+        {
+          "source": "",
+          "users": 1611
+        },
+        {
+          "source": "(data not available)",
+          "users": 921
+        },
+        {
+          "source": "t.co",
+          "users": 781
+        },
+        {
+          "source": "reddit.com",
+          "users": 708
+        },
+        {
+          "source": "facebook.com",
+          "users": 547
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 451
+        },
+        {
+          "source": "bing",
+          "users": 444
+        },
+        {
+          "source": "deployer",
+          "users": 248
+        },
+        {
+          "source": "realclearworld.com",
+          "users": 245
+        }
+      ],
+      "authors": [
+        {
+          "author": "Emily Hallas",
+          "users": "69419",
+          "views": "70981"
+        },
+        {
+          "author": "Hailey Bullis",
+          "users": "7017",
+          "views": "6367"
+        },
+        {
+          "author": "Mackenzie Chase",
+          "users": "6728",
+          "views": "6293"
+        },
+        {
+          "author": "Anna Giaritelli",
+          "users": "6196",
+          "views": "4945"
+        },
+        {
+          "author": "William Barclay",
+          "users": "5001",
+          "views": "4211"
+        },
+        {
+          "author": "Gabrielle M. Etzel",
+          "users": "4834",
+          "views": "4607"
+        },
+        {
+          "author": "Kaelan Deese",
+          "users": "4178",
+          "views": "3263"
+        },
+        {
+          "author": "Brady Knox",
+          "users": "2867",
+          "views": "2343"
+        },
+        {
+          "author": "Emzari Gelashvili",
+          "users": "2313",
+          "views": "1976"
+        },
+        {
+          "author": "Mabinty Quarshie",
+          "users": "2256",
+          "views": "1715"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Iran mandates shutdown to save energy after US economic warfare campaign",
+          "users": "64549",
+          "views": "69281"
+        },
+        {
+          "title": "Donald Trump",
+          "users": "17190",
+          "views": "404"
+        },
+        {
+          "title": "House votes to kill Trump impeachment articles",
+          "users": "6490",
+          "views": "6775"
+        },
+        {
+          "title": "January Supplemental Security direct payment up to $1,029 goes out in 22 days",
+          "users": "5894",
+          "views": "6259"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "5214",
+          "views": "8957"
+        },
+        {
+          "title": "Canada: Helpless state, useless ally",
+          "users": "5021",
+          "views": "5218"
+        },
+        {
+          "title": "Mullin claimed Texas had not filed receipts to receive $7.5 billion reimbursement. Document shows otherwise",
+          "users": "4756",
+          "views": "4861"
+        },
+        {
+          "title": "Pelosi says Congress must pay the trillion-dollar bill for Medicare long-term care",
+          "users": "4442",
+          "views": "4506"
+        },
+        {
+          "title": "US spy agencies deliberately withheld intelligence on Chinese interference in 2020 election: Whistleblower",
+          "users": "2603",
+          "views": "2652"
+        },
+        {
+          "title": "Trump gets second shot at SAVE America Act through the Supreme Court",
+          "users": "2193",
+          "views": "2293"
+        },
+        {
+          "title": "Joe Biden",
+          "users": "1844",
+          "views": "22"
+        },
+        {
+          "title": "House Armed Services Committee chairman waves off Trump threat to withdraw troops from Europe: ‘I don’t think it’s go...",
+          "users": "1668",
+          "views": "1689"
+        },
+        {
+          "title": "Trump says he’s ‘very deeply attracted to’ MAGA radio host",
+          "users": "1509",
+          "views": "1581"
+        },
+        {
+          "title": "Barack Obama",
+          "users": "1362",
+          "views": "26"
+        },
+        {
+          "title": "The FBI read the Fort Hood killer’s emails. Obama’s Pentagon called it workplace violence",
+          "users": "1229",
+          "views": "1256"
+        }
+      ],
+      "sections": [
+        {
+          "section": "Economy",
+          "users": "65611",
+          "views": "69281"
+        },
+        {
+          "section": "news",
+          "users": "11471",
+          "views": "0"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "10748",
+          "views": "11736"
+        },
+        {
+          "section": "House",
+          "users": "8318",
+          "views": "8635"
+        },
+        {
+          "section": "News",
+          "users": "6106",
+          "views": "6467"
+        },
+        {
+          "section": "Immigration",
+          "users": "5088",
+          "views": "5217"
+        },
+        {
+          "section": "Healthcare",
+          "users": "5034",
+          "views": "5155"
+        },
+        {
+          "section": "policy",
+          "users": "4445",
+          "views": "0"
+        },
+        {
+          "section": "op-eds",
+          "users": "4387",
+          "views": "0"
+        },
+        {
+          "section": "Foreign Policy",
+          "users": "2996",
+          "views": "3141"
+        }
+      ]
     }
   ],
   "meta": {
@@ -1776,20 +1776,20 @@
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
     "uniqueAuthors": 30,
-    "uniqueSections": 19,
+    "uniqueSections": 18,
     "sampleAuthors": [
-      "Britta Miller",
-      "Callie Patteson",
-      "Mia Cathell",
-      "Brady Knox",
-      "Rena Rowe"
+      "Jeffrey Lax",
+      "Gabrielle M. Etzel",
+      "Kaelan Deese",
+      "Claire Carter",
+      "Anna Giaritelli"
     ],
     "sampleSections": [
-      "News",
+      "Op-Eds",
+      "op-eds",
       "news",
-      "Energy and Environment",
-      "Justice",
-      "Op-Eds"
+      "Healthcare",
+      "policy"
     ]
   }
 }

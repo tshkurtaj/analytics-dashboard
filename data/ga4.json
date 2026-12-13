@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-12T23:01:56.560Z",
+  "updatedAt": "2026-12-13T22:47:47.119Z",
   "range": {
-    "start": "2026-12-05",
-    "end": "2026-12-11"
+    "start": "2026-12-06",
+    "end": "2026-12-12"
   },
   "rows": [
-    {
-      "date": "20261205",
-      "totalUsers": 209155,
-      "newUsers": 111386,
-      "pageviews": 209124,
-      "sessions": 222170,
-      "bounceRate": 0.7751946707476257,
-      "averageSessionDuration": 100.26031774246297,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 83832
-        },
-        {
-          "source": "(direct)",
-          "users": 58085
-        },
-        {
-          "source": "smartnews.com",
-          "users": 42319
-        },
-        {
-          "source": "google",
-          "users": 7168
-        },
-        {
-          "source": "facebook",
-          "users": 3708
-        },
-        {
-          "source": "(not set)",
-          "users": 2179
-        },
-        {
-          "source": "newsbreak",
-          "users": 1909
-        },
-        {
-          "source": "facebook.com",
-          "users": 1347
-        },
-        {
-          "source": "t.co",
-          "users": 1089
-        },
-        {
-          "source": "deployer",
-          "users": 1013
-        },
-        {
-          "source": "reddit.com",
-          "users": 1012
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 922
-        },
-        {
-          "source": "bing",
-          "users": 879
-        },
-        {
-          "source": "duckduckgo",
-          "users": 542
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 463
-        }
-      ],
-      "authors": [
-        {
-          "author": "Britta Miller",
-          "users": "53428",
-          "views": "54526"
-        },
-        {
-          "author": "Anna Giaritelli",
-          "users": "19879",
-          "views": "19868"
-        },
-        {
-          "author": "Sophia Bangura",
-          "users": "13501",
-          "views": "13623"
-        },
-        {
-          "author": "Jeffrey Lax",
-          "users": "9192",
-          "views": "7904"
-        },
-        {
-          "author": "Gabrielle M. Etzel",
-          "users": "7150",
-          "views": "3123"
-        },
-        {
-          "author": "Claire Carter",
-          "users": "7050",
-          "views": "6679"
-        },
-        {
-          "author": "Rena Rowe",
-          "users": "5539",
-          "views": "3462"
-        },
-        {
-          "author": "Brady Knox",
-          "users": "3698",
-          "views": "3066"
-        },
-        {
-          "author": "Ernie Audino",
-          "users": "3216",
-          "views": "3015"
-        },
-        {
-          "author": "Kaelan Deese",
-          "users": "3198",
-          "views": "2281"
-        }
-      ],
-      "articles": [
-        {
-          "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 26 days",
-          "users": "50553",
-          "views": "53819"
-        },
-        {
-          "title": "Trump official threatens terrorism charges for migrants who pay border smugglers",
-          "users": "18236",
-          "views": "18626"
-        },
-        {
-          "title": "Donald Trump",
-          "users": "16828",
-          "views": "330"
-        },
-        {
-          "title": "Democrats want Trump to rescind order threatening to cut contractors who talk to Congress",
-          "users": "13006",
-          "views": "13569"
-        },
-        {
-          "title": "Fox News has a Laura Ingraham problem",
-          "users": "9085",
-          "views": "9368"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "6342",
-          "views": "12440"
-        },
-        {
-          "title": "Democrats demand answer from Burgum and Vought for anonymous $345 million donation to National Park Service",
-          "users": "4170",
-          "views": "4269"
-        },
-        {
-          "title": "Ilhan Omar's ex-husband received nearly $3 million in Medicaid payments",
-          "users": "3192",
-          "views": "3345"
-        },
-        {
-          "title": "US company says it has run more than 100 field tests of military exoskeleton in Ukraine",
-          "users": "2993",
-          "views": "3126"
-        },
-        {
-          "title": "Iran is running the ‘Lebanon Model’ in Kurdistan — and Washington is giving it a green light",
-          "users": "2964",
-          "views": "3015"
-        },
-        {
-          "title": "Ilhan Omar’s ex-husband received nearly $3 million in Medicaid payments",
-          "users": "2842",
-          "views": "2917"
-        },
-        {
-          "title": "Marco Rubio, is America prepared for the day after Khomeinism?",
-          "users": "2609",
-          "views": "2646"
-        },
-        {
-          "title": "Smoking cannabis ‘probably’ causes cancer, WHO says",
-          "users": "2252",
-          "views": "2316"
-        },
-        {
-          "title": "Washington state Democrats are sabotaging the will of their voters",
-          "users": "1910",
-          "views": "1996"
-        },
-        {
-          "title": "Spanberger and Mullin spar over Virginia’s refusal to cooperate with ICE",
-          "users": "1794",
-          "views": "1918"
-        }
-      ],
-      "sections": [
-        {
-          "section": "News",
-          "users": "51552",
-          "views": "54437"
-        },
-        {
-          "section": "Immigration",
-          "users": "20240",
-          "views": "20932"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "16360",
-          "views": "17439"
-        },
-        {
-          "section": "White House",
-          "users": "14167",
-          "views": "14595"
-        },
-        {
-          "section": "news",
-          "users": "14036",
-          "views": "0"
-        },
-        {
-          "section": "policy",
-          "users": "8308",
-          "views": "0"
-        },
-        {
-          "section": "Healthcare",
-          "users": "5283",
-          "views": "5462"
-        },
-        {
-          "section": "Infrastructure",
-          "users": "5012",
-          "views": "5138"
-        },
-        {
-          "section": "op-eds",
-          "users": "3810",
-          "views": "0"
-        },
-        {
-          "section": "Defense",
-          "users": "3659",
-          "views": "3875"
-        }
-      ]
-    },
     {
       "date": "20261206",
       "totalUsers": 136604,
@@ -1768,6 +1516,258 @@
           "views": "0"
         }
       ]
+    },
+    {
+      "date": "20261212",
+      "totalUsers": 320231,
+      "newUsers": 227618,
+      "pageviews": 188707,
+      "sessions": 324199,
+      "bounceRate": 0.8720816535522935,
+      "averageSessionDuration": 51.604753248035934,
+      "referrers": [
+        {
+          "source": "(direct)",
+          "users": 169205
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 67277
+        },
+        {
+          "source": "smartnews.com",
+          "users": 44898
+        },
+        {
+          "source": "google",
+          "users": 16482
+        },
+        {
+          "source": "(not set)",
+          "users": 4456
+        },
+        {
+          "source": "(data not available)",
+          "users": 1526
+        },
+        {
+          "source": "newsbreak",
+          "users": 1492
+        },
+        {
+          "source": "deployer",
+          "users": 1164
+        },
+        {
+          "source": "reddit.com",
+          "users": 1115
+        },
+        {
+          "source": "facebook.com",
+          "users": 890
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 719
+        },
+        {
+          "source": "t.co",
+          "users": 607
+        },
+        {
+          "source": "me",
+          "users": 527
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 520
+        },
+        {
+          "source": "bing",
+          "users": 483
+        }
+      ],
+      "authors": [
+        {
+          "author": "Timothy Nerozzi",
+          "users": "19277",
+          "views": "19076"
+        },
+        {
+          "author": "Mackenzie Chase",
+          "users": "17378",
+          "views": "18102"
+        },
+        {
+          "author": "Molly Parks",
+          "users": "16950",
+          "views": "13522"
+        },
+        {
+          "author": "Sophia Bangura",
+          "users": "16094",
+          "views": "16222"
+        },
+        {
+          "author": "Colton Overcash",
+          "users": "11481",
+          "views": "10707"
+        },
+        {
+          "author": "Duggan Flanakin",
+          "users": "8467",
+          "views": "8314"
+        },
+        {
+          "author": "Peter Cordi",
+          "users": "6798",
+          "views": "5510"
+        },
+        {
+          "author": "David Zimmermann",
+          "users": "6545",
+          "views": "6053"
+        },
+        {
+          "author": "Gabrielle M. Etzel",
+          "users": "5485",
+          "views": "4278"
+        },
+        {
+          "author": "Britta Miller",
+          "users": "3371",
+          "views": "2947"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Donald Trump",
+          "users": "60298",
+          "views": "628"
+        },
+        {
+          "title": "Netanyahu refuses to go quietly, declares himself ‘next’ prime minister of Israel as Eisenkot takes power",
+          "users": "18587",
+          "views": "18964"
+        },
+        {
+          "title": "Judge refuses to release girl accused of attempted assault before NYC subway killing",
+          "users": "15354",
+          "views": "15998"
+        },
+        {
+          "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 19 days",
+          "users": "14285",
+          "views": "15212"
+        },
+        {
+          "title": "Trump is betting that Democrats take the bait",
+          "users": "11439",
+          "views": "11701"
+        },
+        {
+          "title": "Joe Biden",
+          "users": "8773",
+          "views": "67"
+        },
+        {
+          "title": "Banana republic justice: Guatemala confiscates American money on internet rumor",
+          "users": "8115",
+          "views": "8314"
+        },
+        {
+          "title": "Several states refuse to enforce new federal hemp regulations",
+          "users": "7294",
+          "views": "7621"
+        },
+        {
+          "title": "Iran",
+          "users": "6186",
+          "views": "58"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "5840",
+          "views": "11793"
+        },
+        {
+          "title": "Barack Obama",
+          "users": "5372",
+          "views": "38"
+        },
+        {
+          "title": "Christians say ‘humbug’ to Christmas history — and fulfill Bible prophecy",
+          "users": "5312",
+          "views": "5510"
+        },
+        {
+          "title": "Hillary Clinton",
+          "users": "4216",
+          "views": "32"
+        },
+        {
+          "title": "Execution date set for Texas woman Melissa Lucio, even though she might be innocent",
+          "users": "4029",
+          "views": "4227"
+        },
+        {
+          "title": "Supreme Court",
+          "users": "3984",
+          "views": "30"
+        }
+      ],
+      "sections": [
+        {
+          "section": "Op-Eds",
+          "users": "22919",
+          "views": "24815"
+        },
+        {
+          "section": "World",
+          "users": "20840",
+          "views": "21692"
+        },
+        {
+          "section": "Crime",
+          "users": "17605",
+          "views": "18524"
+        },
+        {
+          "section": "News",
+          "users": "15328",
+          "views": "16298"
+        },
+        {
+          "section": "news",
+          "users": "14200",
+          "views": "0"
+        },
+        {
+          "section": "State",
+          "users": "6833",
+          "views": "7058"
+        },
+        {
+          "section": "Beltway Confidential",
+          "users": "5574",
+          "views": "5791"
+        },
+        {
+          "section": "Healthcare",
+          "users": "4125",
+          "views": "4284"
+        },
+        {
+          "section": "Justice",
+          "users": "4089",
+          "views": "4289"
+        },
+        {
+          "section": "op-eds",
+          "users": "3737",
+          "views": "0"
+        }
+      ]
     }
   ],
   "meta": {
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 30,
-    "uniqueSections": 22,
+    "uniqueAuthors": 31,
+    "uniqueSections": 23,
     "sampleAuthors": [
       "Britta Miller",
-      "Anna Giaritelli",
-      "Sophia Bangura",
-      "Jeffrey Lax",
-      "Gabrielle M. Etzel"
+      "Claire Carter",
+      "Michael Levin",
+      "Gabrielle M. Etzel",
+      "Tera Dahl-Jones"
     ],
     "sampleSections": [
       "News",
-      "Immigration",
       "Op-Eds",
+      "news",
       "White House",
-      "news"
+      "policy"
     ]
   }
 }

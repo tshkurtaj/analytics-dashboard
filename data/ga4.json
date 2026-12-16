@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-15T03:32:20.009Z",
+  "updatedAt": "2026-12-16T02:55:02.503Z",
   "range": {
-    "start": "2026-12-08",
-    "end": "2026-12-14"
+    "start": "2026-12-09",
+    "end": "2026-12-15"
   },
   "rows": [
-    {
-      "date": "20261208",
-      "totalUsers": 229987,
-      "newUsers": 143190,
-      "pageviews": 187529,
-      "sessions": 244416,
-      "bounceRate": 0.7731326918041372,
-      "averageSessionDuration": 85.33512841943244,
-      "referrers": [
-        {
-          "source": "(direct)",
-          "users": 106703
-        },
-        {
-          "source": "newsbreak.com",
-          "users": 58600
-        },
-        {
-          "source": "smartnews.com",
-          "users": 30264
-        },
-        {
-          "source": "google",
-          "users": 10756
-        },
-        {
-          "source": "(not set)",
-          "users": 2201
-        },
-        {
-          "source": "t.co",
-          "users": 1845
-        },
-        {
-          "source": "reddit.com",
-          "users": 1545
-        },
-        {
-          "source": "newsbreak",
-          "users": 1356
-        },
-        {
-          "source": "facebook.com",
-          "users": 1269
-        },
-        {
-          "source": "bing",
-          "users": 1101
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 1063
-        },
-        {
-          "source": "deployer",
-          "users": 1015
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 851
-        },
-        {
-          "source": "twitter",
-          "users": 684
-        },
-        {
-          "source": "aocr.org",
-          "users": 606
-        }
-      ],
-      "authors": [
-        {
-          "author": "David Zimmermann",
-          "users": "25793",
-          "views": "26130"
-        },
-        {
-          "author": "Zach Halaschak",
-          "users": "13996",
-          "views": "11530"
-        },
-        {
-          "author": "Timothy P. Carney",
-          "users": "7844",
-          "views": "7545"
-        },
-        {
-          "author": "Michael Levin",
-          "users": "6771",
-          "views": "6691"
-        },
-        {
-          "author": "Jon Miltimore",
-          "users": "6005",
-          "views": "5379"
-        },
-        {
-          "author": "Britta Miller",
-          "users": "5770",
-          "views": "1280"
-        },
-        {
-          "author": "Claire Carter",
-          "users": "5437",
-          "views": "2702"
-        },
-        {
-          "author": "Emzari Gelashvili",
-          "users": "5282",
-          "views": "5115"
-        },
-        {
-          "author": "Mia Cathell",
-          "users": "4717",
-          "views": "3515"
-        },
-        {
-          "author": "Rena Rowe",
-          "users": "3745",
-          "views": "2355"
-        }
-      ],
-      "articles": [
-        {
-          "title": "Donald Trump",
-          "users": "40907",
-          "views": "671"
-        },
-        {
-          "title": "Trump defends White House ballroom as necessary upgrade from ‘ridiculous’ existing space",
-          "users": "23536",
-          "views": "24482"
-        },
-        {
-          "title": "Democrats will rewrite the tax code, Schumer says in speech laying out agenda",
-          "users": "11268",
-          "views": "11554"
-        },
-        {
-          "title": "AOC has a problem with Christians",
-          "users": "7720",
-          "views": "7901"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7641",
-          "views": "14733"
-        },
-        {
-          "title": "The real reason why they took down John Wayne’s name",
-          "users": "6813",
-          "views": "7142"
-        },
-        {
-          "title": "Minnesota’s paid leave law is proving its critics right",
-          "users": "6029",
-          "views": "6322"
-        },
-        {
-          "title": "Russia is stocking Kaliningrad for a siege. Russians already live in one",
-          "users": "5273",
-          "views": "5384"
-        },
-        {
-          "title": "Joe Biden",
-          "users": "3904",
-          "views": "59"
-        },
-        {
-          "title": "Barack Obama",
-          "users": "3577",
-          "views": "47"
-        },
-        {
-          "title": "First round of December Social Security goes out in three days",
-          "users": "3463",
-          "views": "3934"
-        },
-        {
-          "title": "Soros foundation had access to sensitive government information through USAID: Biden-era emails",
-          "users": "2992",
-          "views": "3096"
-        },
-        {
-          "title": "Democrats will rewrite the tax code, Schumer says in speech on his agenda",
-          "users": "2790",
-          "views": "2913"
-        },
-        {
-          "title": "Hillary Clinton",
-          "users": "2783",
-          "views": "25"
-        },
-        {
-          "title": "Bernie Moreno’s frosty relationship with Sherrod Brown shows no signs of thawing",
-          "users": "2439",
-          "views": "2511"
-        }
-      ],
-      "sections": [
-        {
-          "section": "White House",
-          "users": "27336",
-          "views": "28835"
-        },
-        {
-          "section": "news",
-          "users": "18889",
-          "views": "0"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "18426",
-          "views": "19614"
-        },
-        {
-          "section": "Finance and Economy",
-          "users": "14262",
-          "views": "14720"
-        },
-        {
-          "section": "policy",
-          "users": "10738",
-          "views": "0"
-        },
-        {
-          "section": "Beltway Confidential",
-          "users": "7818",
-          "views": "8094"
-        },
-        {
-          "section": "Faith, Freedom, and Self-Reliance",
-          "users": "5154",
-          "views": "5396"
-        },
-        {
-          "section": "opinion",
-          "users": "4613",
-          "views": "0"
-        },
-        {
-          "section": "op-eds",
-          "users": "3931",
-          "views": "0"
-        },
-        {
-          "section": "Foreign Policy",
-          "users": "3692",
-          "views": "3832"
-        }
-      ]
-    },
     {
       "date": "20261209",
       "totalUsers": 312536,
@@ -382,78 +130,78 @@
       "articles": [
         {
           "title": "Iran mandates shutdown to save energy after US economic warfare campaign",
-          "users": "103930",
-          "views": "106143"
+          "users": "104010",
+          "views": "106165"
         },
         {
           "title": "Donald Trump",
-          "users": "41086",
-          "views": "466"
+          "users": "41046",
+          "views": "469"
         },
         {
           "title": "January Supplemental Security direct payment up to $1,029 goes out in 22 days",
-          "users": "13872",
-          "views": "14710"
+          "users": "13897",
+          "views": "14726"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7733",
-          "views": "14832"
+          "users": "7738",
+          "views": "14783"
         },
         {
           "title": "Mullin claimed Texas had not filed receipts to receive $7.5 billion reimbursement. Document shows otherwise",
-          "users": "6145",
-          "views": "6282"
+          "users": "6128",
+          "views": "6292"
         },
         {
           "title": "Pelosi says Congress must pay the trillion-dollar bill for Medicare long-term care",
-          "users": "4880",
-          "views": "4973"
-        },
-        {
-          "title": "Democrats will rewrite the tax code, Schumer says in speech laying out agenda",
-          "users": "4781",
-          "views": "4877"
+          "users": "4904",
+          "views": "4997"
         },
         {
           "title": "Democrats won on affordability. Now they want to take over your healthcare",
-          "users": "4780",
-          "views": "4885"
+          "users": "4776",
+          "views": "4880"
+        },
+        {
+          "title": "Democrats will rewrite the tax code, Schumer says in speech laying out agenda",
+          "users": "4768",
+          "views": "4867"
         },
         {
           "title": "AOC has a problem with Christians",
-          "users": "4371",
-          "views": "4542"
+          "users": "4373",
+          "views": "4541"
         },
         {
           "title": "Minnesota’s paid leave law is proving its critics right",
-          "users": "4101",
-          "views": "4214"
+          "users": "4105",
+          "views": "4215"
         },
         {
           "title": "Joe Biden",
-          "users": "3798",
-          "views": "46"
+          "users": "3808",
+          "views": "48"
         },
         {
           "title": "House votes to kill Trump impeachment articles",
-          "users": "3645",
-          "views": "3758"
+          "users": "3660",
+          "views": "3771"
         },
         {
           "title": "Barack Obama",
-          "users": "3519",
-          "views": "35"
+          "users": "3527",
+          "views": "36"
         },
         {
           "title": "Russia is stocking Kaliningrad for a siege. Russians already live in one",
-          "users": "3281",
-          "views": "3334"
+          "users": "3290",
+          "views": "3346"
         },
         {
           "title": "Hillary Clinton",
-          "users": "2947",
-          "views": "12"
+          "users": "2958",
+          "views": "13"
         }
       ],
       "sections": [
@@ -634,78 +382,78 @@
       "articles": [
         {
           "title": "Iran mandates shutdown to save energy after US economic warfare campaign",
-          "users": "75218",
-          "views": "82124"
+          "users": "75275",
+          "views": "82126"
         },
         {
           "title": "Donald Trump",
-          "users": "26905",
-          "views": "573"
+          "users": "26887",
+          "views": "572"
         },
         {
           "title": "House votes to kill Trump impeachment articles",
-          "users": "8597",
-          "views": "9009"
+          "users": "8589",
+          "views": "9020"
         },
         {
           "title": "Trump vents frustration over ‘time wasted’ with Epstein bill when asked about signing",
-          "users": "8183",
-          "views": "8437"
+          "users": "8185",
+          "views": "8434"
         },
         {
           "title": "Canada: Helpless state, useless ally",
-          "users": "8064",
-          "views": "8369"
+          "users": "8065",
+          "views": "8367"
         },
         {
           "title": "January Supplemental Security direct payment up to $1,029 goes out in 22 days",
-          "users": "7894",
-          "views": "8375"
+          "users": "7920",
+          "views": "8383"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7482",
-          "views": "14698"
+          "users": "7489",
+          "views": "14639"
         },
         {
           "title": "Mullin claimed Texas had not filed receipts to receive $7.5 billion reimbursement. Document shows otherwise",
-          "users": "6389",
-          "views": "6535"
+          "users": "6385",
+          "views": "6526"
         },
         {
           "title": "Pelosi says Congress must pay the trillion-dollar bill for Medicare long-term care",
-          "users": "6180",
-          "views": "6289"
+          "users": "6146",
+          "views": "6270"
         },
         {
           "title": "Moreno-Warren Social Security tax hike would raise $1.9 trillion in a decade: CBO",
-          "users": "5274",
-          "views": "5481"
+          "users": "5275",
+          "views": "5478"
         },
         {
           "title": "Minnesota’s paid leave law is proving its critics right",
-          "users": "4333",
-          "views": "4628"
+          "users": "4337",
+          "views": "4623"
         },
         {
           "title": "US spy agencies deliberately withheld intelligence on Chinese interference in 2020 election: Whistleblower",
-          "users": "3413",
-          "views": "3500"
+          "users": "3419",
+          "views": "3503"
         },
         {
           "title": "Trump gets second shot at SAVE America Act through the Supreme Court",
-          "users": "3159",
-          "views": "3279"
+          "users": "3171",
+          "views": "3296"
         },
         {
           "title": "Joe Biden",
-          "users": "2618",
+          "users": "2608",
           "views": "40"
         },
         {
           "title": "The FBI read the Fort Hood killer’s emails. Obama’s Pentagon called it workplace violence",
-          "users": "2364",
-          "views": "2416"
+          "users": "2374",
+          "views": "2425"
         }
       ],
       "sections": [
@@ -886,78 +634,78 @@
       "articles": [
         {
           "title": "Donald Trump",
-          "users": "19475",
-          "views": "308"
+          "users": "19477",
+          "views": "309"
         },
         {
           "title": "Moreno-Warren Social Security tax hike would raise $1.9 trillion in a decade: CBO",
-          "users": "14006",
-          "views": "14734"
+          "users": "13997",
+          "views": "14707"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7042",
-          "views": "14622"
+          "users": "7047",
+          "views": "14591"
         },
         {
           "title": "Execution date set for Texas woman Melissa Lucio, even though she might be innocent",
-          "users": "6471",
-          "views": "6742"
+          "users": "6466",
+          "views": "6738"
         },
         {
           "title": "Dr. Oz to close 14 transplant systems missing thousands of life-saving surgeries",
-          "users": "6336",
-          "views": "6615"
+          "users": "6333",
+          "views": "6597"
         },
         {
           "title": "Supreme Court seems tired of lower courts meddling in deportations",
-          "users": "6111",
-          "views": "6431"
+          "users": "6100",
+          "views": "6418"
         },
         {
           "title": "Netanyahu refuses to go quietly, declares himself ‘next’ prime minister of Israel as Eisenkot takes power",
-          "users": "4618",
-          "views": "4709"
+          "users": "4609",
+          "views": "4698"
         },
         {
           "title": "Black America can’t dodge the Jacky Liang conversation",
-          "users": "4290",
-          "views": "4441"
+          "users": "4297",
+          "views": "4450"
         },
         {
           "title": "Rick Scott holds up government funding over daylight saving demand",
-          "users": "4051",
-          "views": "4201"
+          "users": "4060",
+          "views": "4211"
         },
         {
           "title": "Pelosi says Congress must pay the trillion-dollar bill for Medicare long-term care",
-          "users": "3754",
-          "views": "3818"
+          "users": "3755",
+          "views": "3820"
         },
         {
           "title": "Good riddance to the Smithsonian’s activist-in-chief",
-          "users": "3260",
-          "views": "3472"
+          "users": "3261",
+          "views": "3464"
         },
         {
           "title": "Judge refuses to release girl accused of attempted assault before NYC subway killing",
-          "users": "2986",
-          "views": "3066"
-        },
-        {
-          "title": "Aide shuts down Joe Biden’s chance encounter with reporter on Amtrak train",
-          "users": "2552",
-          "views": "2764"
+          "users": "2984",
+          "views": "3064"
         },
         {
           "title": "Illegal immigrants from Honduras who evaded ICE are facing charges for crash that killed Florida man",
+          "users": "2549",
+          "views": "2685"
+        },
+        {
+          "title": "Aide shuts down Joe Biden’s chance encounter with reporter on Amtrak train",
           "users": "2548",
-          "views": "2684"
+          "views": "2759"
         },
         {
           "title": "Canada: Helpless state, useless ally",
-          "users": "2382",
-          "views": "2484"
+          "users": "2365",
+          "views": "2469"
         }
       ],
       "sections": [
@@ -1138,78 +886,78 @@
       "articles": [
         {
           "title": "Donald Trump",
-          "users": "60285",
-          "views": "619"
+          "users": "60267",
+          "views": "632"
         },
         {
           "title": "Netanyahu refuses to go quietly, declares himself ‘next’ prime minister of Israel as Eisenkot takes power",
-          "users": "18569",
-          "views": "18969"
+          "users": "18596",
+          "views": "18963"
         },
         {
           "title": "Judge refuses to release girl accused of attempted assault before NYC subway killing",
-          "users": "15383",
-          "views": "16024"
+          "users": "15376",
+          "views": "16026"
         },
         {
           "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 19 days",
-          "users": "14272",
-          "views": "15213"
+          "users": "14245",
+          "views": "15202"
         },
         {
           "title": "Trump is betting that Democrats take the bait",
-          "users": "11439",
-          "views": "11697"
+          "users": "11420",
+          "views": "11681"
         },
         {
           "title": "Joe Biden",
-          "users": "8760",
-          "views": "67"
+          "users": "8764",
+          "views": "68"
         },
         {
           "title": "Banana republic justice: Guatemala confiscates American money on internet rumor",
-          "users": "8107",
-          "views": "8315"
+          "users": "8117",
+          "views": "8318"
         },
         {
           "title": "Several states refuse to enforce new federal hemp regulations",
-          "users": "7305",
-          "views": "7616"
+          "users": "7308",
+          "views": "7630"
         },
         {
           "title": "Iran",
-          "users": "6168",
-          "views": "58"
+          "users": "6188",
+          "views": "59"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "5849",
-          "views": "11809"
+          "users": "5838",
+          "views": "11811"
         },
         {
           "title": "Barack Obama",
-          "users": "5383",
-          "views": "38"
+          "users": "5381",
+          "views": "39"
         },
         {
           "title": "Christians say ‘humbug’ to Christmas history — and fulfill Bible prophecy",
-          "users": "5314",
-          "views": "5512"
+          "users": "5316",
+          "views": "5515"
         },
         {
           "title": "Hillary Clinton",
-          "users": "4212",
+          "users": "4220",
           "views": "32"
         },
         {
           "title": "Execution date set for Texas woman Melissa Lucio, even though she might be innocent",
-          "users": "4032",
-          "views": "4230"
+          "users": "4025",
+          "views": "4220"
         },
         {
           "title": "Supreme Court",
-          "users": "3995",
-          "views": "30"
+          "users": "3981",
+          "views": "29"
         }
       ],
       "sections": [
@@ -1390,78 +1138,78 @@
       "articles": [
         {
           "title": "Second round of December Social Security payments goes out in three days",
-          "users": "52480",
-          "views": "56198"
+          "users": "52386",
+          "views": "56078"
         },
         {
           "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
-          "users": "32842",
+          "users": "32866",
           "views": "33939"
         },
         {
           "title": "Several states refuse to enforce new federal hemp regulations",
-          "users": "10245",
-          "views": "10577"
+          "users": "10254",
+          "views": "10565"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "5926",
-          "views": "11445"
+          "users": "5916",
+          "views": "11437"
         },
         {
           "title": "Trump is betting that Democrats take the bait",
-          "users": "4878",
-          "views": "4968"
+          "users": "4871",
+          "views": "4961"
         },
         {
           "title": "Banana republic justice: Guatemala confiscates American money on internet rumor",
-          "users": "3589",
-          "views": "3644"
+          "users": "3577",
+          "views": "3631"
         },
         {
           "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 19 days",
-          "users": "3334",
-          "views": "3590"
+          "users": "3329",
+          "views": "3582"
         },
         {
           "title": "How Chuck Schumer poisoned Washington",
-          "users": "3139",
-          "views": "3271"
+          "users": "3143",
+          "views": "3274"
         },
         {
           "title": "Judge refuses to release girl accused of attempted assault before NYC subway killing",
-          "users": "2220",
-          "views": "2312"
+          "users": "2216",
+          "views": "2306"
         },
         {
           "title": "Iowa Democrat who won after quitting race cannot resign, delaying special election",
-          "users": "2211",
-          "views": "2251"
+          "users": "2215",
+          "views": "2253"
         },
         {
           "title": "January Supplemental Security direct payment up to $1,029 goes out in 18 days",
-          "users": "1980",
-          "views": "2106"
+          "users": "1975",
+          "views": "2098"
         },
         {
           "title": "They don’t want Jews to be silent. They want Jews to say what they’re told",
-          "users": "1878",
-          "views": "1935"
+          "users": "1884",
+          "views": "1941"
         },
         {
           "title": "JFK assassination report revelations may not be where conspiracy theorists have been looking",
-          "users": "1874",
-          "views": "1944"
+          "users": "1877",
+          "views": "1945"
         },
         {
           "title": "Democrats see Netanyahu’s ouster as chance for a ‘reset’ in US-Israeli relations",
-          "users": "1797",
-          "views": "1873"
+          "users": "1803",
+          "views": "1880"
         },
         {
           "title": "Winners and losers of 2026: Rubio, Fauci … and the Brewers",
-          "users": "1764",
-          "views": "1965"
+          "users": "1770",
+          "views": "1970"
         }
       ],
       "sections": [
@@ -1519,253 +1267,505 @@
     },
     {
       "date": "20261214",
-      "totalUsers": 105380,
-      "newUsers": 53405,
-      "pageviews": 127669,
-      "sessions": 111959,
-      "bounceRate": 0.6920122544860172,
-      "averageSessionDuration": 62.99908999882993,
+      "totalUsers": 131566,
+      "newUsers": 69796,
+      "pageviews": 160345,
+      "sessions": 144696,
+      "bounceRate": 0.6991485597390391,
+      "averageSessionDuration": 126.76027715143474,
       "referrers": [
         {
-          "source": "(not set)",
-          "users": 54221
+          "source": "newsbreak.com",
+          "users": 46759
         },
         {
           "source": "(direct)",
-          "users": 18516
-        },
-        {
-          "source": "newsbreak.com",
-          "users": 17631
-        },
-        {
-          "source": "google",
-          "users": 3860
+          "users": 35954
         },
         {
           "source": "smartnews.com",
-          "users": 2751
+          "users": 23757
         },
         {
-          "source": "",
-          "users": 1565
+          "source": "google",
+          "users": 8940
         },
         {
-          "source": "(data not available)",
-          "users": 1021
-        },
-        {
-          "source": "facebook.com",
-          "users": 667
+          "source": "(not set)",
+          "users": 1955
         },
         {
           "source": "newsbreak",
-          "users": 643
-        },
-        {
-          "source": "news.google.com",
-          "users": 580
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 545
-        },
-        {
-          "source": "facebook",
-          "users": 483
-        },
-        {
-          "source": "bing",
-          "users": 480
+          "users": 1002
         },
         {
           "source": "deployer",
-          "users": 397
+          "users": 950
+        },
+        {
+          "source": "facebook.com",
+          "users": 924
+        },
+        {
+          "source": "bing",
+          "users": 793
+        },
+        {
+          "source": "facebook",
+          "users": 754
+        },
+        {
+          "source": "news.google.com",
+          "users": 751
         },
         {
           "source": "t.co",
-          "users": 330
+          "users": 725
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 723
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 708
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 546
         }
       ],
       "authors": [
         {
           "author": "Mackenzie Chase",
-          "users": "20780",
-          "views": "20673"
+          "users": "22445",
+          "views": "22404"
         },
         {
           "author": "Molly Parks",
-          "users": "7733",
-          "views": "6618"
+          "users": "8482",
+          "views": "7161"
         },
         {
           "author": "David Zimmermann",
-          "users": "6569",
-          "views": "5348"
+          "users": "7304",
+          "views": "5875"
         },
         {
           "author": "Emily Hallas",
-          "users": "4410",
-          "views": "3479"
+          "users": "5444",
+          "views": "4362"
         },
         {
           "author": "Anna Giaritelli",
-          "users": "4037",
-          "views": "3786"
-        },
-        {
-          "author": "The Associated Press",
-          "users": "3827",
-          "views": "3860"
+          "users": "4343",
+          "views": "4052"
         },
         {
           "author": "Colton Overcash",
-          "users": "3646",
-          "views": "2792"
+          "users": "4132",
+          "views": "3160"
+        },
+        {
+          "author": "Christian Datoc",
+          "users": "3959",
+          "views": "3071"
+        },
+        {
+          "author": "The Associated Press",
+          "users": "3870",
+          "views": "3917"
         },
         {
           "author": "Washington Examiner",
-          "users": "2318",
-          "views": "1516"
+          "users": "2522",
+          "views": "1627"
         },
         {
-          "author": "Timothy P. Carney",
-          "users": "2113",
-          "views": "1507"
-        },
-        {
-          "author": "Sophia Bangura",
-          "users": "1738",
-          "views": "684"
+          "author": "Leonid Baratz",
+          "users": "2301",
+          "views": "2113"
         }
       ],
       "articles": [
         {
           "title": "January Supplemental Security direct payment up to $1,029 goes out in 18 days",
-          "users": "11731",
-          "views": "12470"
+          "users": "12851",
+          "views": "13633"
         },
         {
           "title": "Second round of December Social Security payments goes out in three days",
-          "users": "7356",
-          "views": "7777"
+          "users": "7757",
+          "views": "8275"
         },
         {
           "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "6177",
-          "views": "11664"
-        },
-        {
-          "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
-          "users": "3758",
-          "views": "3844"
-        },
-        {
-          "title": "Trump is betting that Democrats take the bait",
-          "users": "3691",
-          "views": "3802"
-        },
-        {
-          "title": "Several states refuse to enforce new federal hemp regulations",
-          "users": "3262",
-          "views": "3417"
-        },
-        {
-          "title": "DHS ups self-deportation payments in holiday push for illegal immigrants to leave",
-          "users": "2739",
-          "views": "2862"
-        },
-        {
-          "title": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
-          "users": "2556",
-          "views": "2726"
-        },
-        {
-          "title": "Which G20 leaders are actually staying at Trump Doral",
-          "users": "2523",
-          "views": "2609"
+          "users": "7207",
+          "views": "14111"
         },
         {
           "title": "Donald Trump",
-          "users": "2112",
-          "views": "2031"
+          "users": "4459",
+          "views": "4382"
         },
         {
-          "title": "How Chuck Schumer poisoned Washington",
-          "users": "2041",
-          "views": "2104"
+          "title": "Trump is betting that Democrats take the bait",
+          "users": "4163",
+          "views": "4299"
+        },
+        {
+          "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
+          "users": "3805",
+          "views": "3911"
+        },
+        {
+          "title": "Several states refuse to enforce new federal hemp regulations",
+          "users": "3525",
+          "views": "3702"
+        },
+        {
+          "title": "Which G20 leaders are actually staying at Trump Doral",
+          "users": "3240",
+          "views": "3371"
+        },
+        {
+          "title": "DHS ups self-deportation payments in holiday push for illegal immigrants to leave",
+          "users": "2971",
+          "views": "3142"
+        },
+        {
+          "title": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
+          "users": "2761",
+          "views": "2942"
         },
         {
           "title": "Iran’s dollar-store drone propaganda hides a real Russian and Chinese threat",
-          "users": "1619",
-          "views": "1671"
+          "users": "2294",
+          "views": "2355"
+        },
+        {
+          "title": "How Chuck Schumer poisoned Washington",
+          "users": "2178",
+          "views": "2245"
+        },
+        {
+          "title": "Trump says he hasn’t spoken to Biden in a long time: ‘I don’t want to embarrass him’",
+          "users": "2126",
+          "views": "2155"
         },
         {
           "title": "Trump floats veto of annual defense act over Democratic guardrails on Iran war",
-          "users": "1503",
-          "views": "1570"
+          "users": "1658",
+          "views": "1732"
         },
         {
           "title": "Mike Johnson says serving out term depends on where he can have ‘bigger influence’",
-          "users": "1362",
-          "views": "1381"
-        },
-        {
-          "title": "DOJ hits back at Virginia Democrat Louise Lucas’s ‘drastic’ attempt to derail marijuana case",
-          "users": "1253",
-          "views": "1289"
+          "users": "1561",
+          "views": "1583"
         }
       ],
       "sections": [
         {
-          "section": "News",
-          "users": "12265",
-          "views": "13101"
-        },
-        {
           "section": "news",
-          "users": "11443",
+          "users": "14605",
           "views": "0"
         },
         {
+          "section": "News",
+          "users": "13284",
+          "views": "14279"
+        },
+        {
           "section": "Op-Eds",
-          "users": "8430",
-          "views": "9162"
+          "users": "10200",
+          "views": "11195"
         },
         {
           "section": "World",
-          "users": "7939",
-          "views": "8320"
+          "users": "8912",
+          "views": "9363"
         },
         {
           "section": "Finance and Economy",
-          "users": "7618",
-          "views": "8046"
+          "users": "8109",
+          "views": "8603"
         },
         {
           "section": "Crime",
-          "users": "4864",
-          "views": "5200"
+          "users": "5134",
+          "views": "5487"
         },
         {
           "section": "State",
-          "users": "4186",
-          "views": "4342"
+          "users": "4591",
+          "views": "4759"
         },
         {
           "section": "op-eds",
-          "users": "3600",
+          "users": "4189",
           "views": "0"
         },
         {
           "section": "policy",
-          "users": "3566",
+          "users": "4105",
           "views": "0"
         },
         {
-          "section": "opinion",
-          "users": "2896",
+          "section": "White House",
+          "users": "3863",
+          "views": "4001"
+        }
+      ]
+    },
+    {
+      "date": "20261215",
+      "totalUsers": 107317,
+      "newUsers": 75454,
+      "pageviews": 103109,
+      "sessions": 111532,
+      "bounceRate": 0.6925456371265646,
+      "averageSessionDuration": 55.16908460425708,
+      "referrers": [
+        {
+          "source": "(direct)",
+          "users": 47095
+        },
+        {
+          "source": "(not set)",
+          "users": 34648
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 5860
+        },
+        {
+          "source": "google",
+          "users": 4851
+        },
+        {
+          "source": "reddit.com",
+          "users": 4027
+        },
+        {
+          "source": "",
+          "users": 1862
+        },
+        {
+          "source": "smartnews.com",
+          "users": 1836
+        },
+        {
+          "source": "facebook.com",
+          "users": 1157
+        },
+        {
+          "source": "t.co",
+          "users": 1038
+        },
+        {
+          "source": "(data not available)",
+          "users": 794
+        },
+        {
+          "source": "facebook",
+          "users": 569
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 568
+        },
+        {
+          "source": "deployer",
+          "users": 420
+        },
+        {
+          "source": "bing",
+          "users": 410
+        },
+        {
+          "source": "newsshowcase",
+          "users": 319
+        }
+      ],
+      "authors": [
+        {
+          "author": "Kaelan Deese",
+          "users": "7234",
+          "views": "405"
+        },
+        {
+          "author": "Hailey Bullis and Ramsey Touchberry",
+          "users": "6568",
+          "views": "6924"
+        },
+        {
+          "author": "Emily Hallas",
+          "users": "5096",
+          "views": "4124"
+        },
+        {
+          "author": "Christian Datoc",
+          "users": "3027",
+          "views": "2568"
+        },
+        {
+          "author": "Claire Carter",
+          "users": "2779",
+          "views": "1783"
+        },
+        {
+          "author": "Rena Rowe",
+          "users": "2321",
+          "views": "1547"
+        },
+        {
+          "author": "Timothy P. Carney",
+          "users": "2061",
+          "views": "1342"
+        },
+        {
+          "author": "Mackenzie Chase",
+          "users": "1651",
+          "views": "1548"
+        },
+        {
+          "author": "Hailey Bullis",
+          "users": "1562",
+          "views": "455"
+        },
+        {
+          "author": "Molly Parks",
+          "users": "1435",
+          "views": "849"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Congress inches toward defense bill deal as Trump threatens veto",
+          "users": "6635",
+          "views": "6932"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "5665",
+          "views": "10681"
+        },
+        {
+          "title": "DOJ warns DC is ‘totally vulnerable to attack’ without Trump’s triumphal arch",
+          "users": "5076",
+          "views": "5378"
+        },
+        {
+          "title": "Donald Trump",
+          "users": "4490",
+          "views": "4339"
+        },
+        {
+          "title": "Trump says he hasn’t spoken to Biden in a long time: ‘I don’t want to embarrass him’",
+          "users": "2173",
+          "views": "2199"
+        },
+        {
+          "title": "Trump DOJ urged to investigate possible lobster price fixing",
+          "users": "1588",
+          "views": "1725"
+        },
+        {
+          "title": "Democrats’ ‘everything-bagel’ paid leave",
+          "users": "1587",
+          "views": "1638"
+        },
+        {
+          "title": "'Dude's running'",
+          "users": "1315",
+          "views": "1363"
+        },
+        {
+          "title": "Iran’s dollar-store drone propaganda hides a real Russian and Chinese threat",
+          "users": "1244",
+          "views": "1274"
+        },
+        {
+          "title": "Iran",
+          "users": "1197",
+          "views": "1167"
+        },
+        {
+          "title": "Majority of Democrats don’t want Harris to make 2028 presidential bid: Poll",
+          "users": "1135",
+          "views": "1165"
+        },
+        {
+          "title": "Which G20 leaders are actually staying at Trump Doral",
+          "users": "1042",
+          "views": "1085"
+        },
+        {
+          "title": "Netanyahu says Oct. 7 inquiry is a ‘political whitewash’",
+          "users": "1012",
+          "views": "1057"
+        },
+        {
+          "title": "January Supplemental Security direct payment up to $1,029 goes out in 18 days",
+          "users": "877",
+          "views": "915"
+        },
+        {
+          "title": "America 250",
+          "users": "784",
+          "views": "890"
+        }
+      ],
+      "sections": [
+        {
+          "section": "news",
+          "users": "17161",
           "views": "0"
+        },
+        {
+          "section": "Defense",
+          "users": "6664",
+          "views": "7036"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "3360",
+          "views": "3568"
+        },
+        {
+          "section": "White House",
+          "users": "2961",
+          "views": "3027"
+        },
+        {
+          "section": "opinion",
+          "users": "2711",
+          "views": "0"
+        },
+        {
+          "section": "op-eds",
+          "users": "2549",
+          "views": "0"
+        },
+        {
+          "section": "policy",
+          "users": "2472",
+          "views": "0"
+        },
+        {
+          "section": "World",
+          "users": "2159",
+          "views": "2265"
+        },
+        {
+          "section": "Beltway Confidential",
+          "users": "1991",
+          "views": "2158"
+        },
+        {
+          "section": "Justice",
+          "users": "1866",
+          "views": "1947"
         }
       ]
     }
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 30,
-    "uniqueSections": 23,
+    "uniqueAuthors": 31,
+    "uniqueSections": 22,
     "sampleAuthors": [
-      "David Zimmermann",
-      "Zach Halaschak",
-      "Timothy P. Carney",
-      "Michael Levin",
-      "Jon Miltimore"
+      "Emily Hallas",
+      "Mackenzie Chase",
+      "Anna Giaritelli",
+      "Gabrielle M. Etzel",
+      "Zach Halaschak"
     ],
     "sampleSections": [
-      "White House",
+      "Economy",
       "news",
       "Op-Eds",
-      "Finance and Economy",
-      "policy"
+      "News",
+      "Immigration"
     ]
   }
 }

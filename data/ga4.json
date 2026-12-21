@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-20T13:15:10.427Z",
+  "updatedAt": "2026-12-21T16:49:35.369Z",
   "range": {
-    "start": "2026-12-13",
-    "end": "2026-12-19"
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
   "rows": [
-    {
-      "date": "20261213",
-      "totalUsers": 184139,
-      "newUsers": 90466,
-      "pageviews": 217254,
-      "sessions": 195850,
-      "bounceRate": 0.7717130456982384,
-      "averageSessionDuration": 81.52715979113097,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 112612
-        },
-        {
-          "source": "smartnews.com",
-          "users": 28414
-        },
-        {
-          "source": "(direct)",
-          "users": 22131
-        },
-        {
-          "source": "google",
-          "users": 5853
-        },
-        {
-          "source": "(not set)",
-          "users": 1975
-        },
-        {
-          "source": "newsbreak",
-          "users": 1942
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 1473
-        },
-        {
-          "source": "news.google.com",
-          "users": 1321
-        },
-        {
-          "source": "reddit.com",
-          "users": 996
-        },
-        {
-          "source": "facebook.com",
-          "users": 859
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 636
-        },
-        {
-          "source": "facebook",
-          "users": 540
-        },
-        {
-          "source": "bing",
-          "users": 501
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 440
-        },
-        {
-          "source": "deployer",
-          "users": 437
-        }
-      ],
-      "authors": [
-        {
-          "author": "Mackenzie Chase",
-          "users": "61254",
-          "views": "62675"
-        },
-        {
-          "author": "The Associated Press",
-          "users": "34067",
-          "views": "34436"
-        },
-        {
-          "author": "Molly Parks",
-          "users": "13647",
-          "views": "11970"
-        },
-        {
-          "author": "David Zimmermann",
-          "users": "7810",
-          "views": "6128"
-        },
-        {
-          "author": "Colton Overcash",
-          "users": "4856",
-          "views": "4441"
-        },
-        {
-          "author": "Duggan Flanakin",
-          "users": "3716",
-          "views": "3626"
-        },
-        {
-          "author": "Timothy P. Carney",
-          "users": "3268",
-          "views": "2186"
-        },
-        {
-          "author": "Sophia Bangura",
-          "users": "2909",
-          "views": "2576"
-        },
-        {
-          "author": "Christine Valora",
-          "users": "2800",
-          "views": "2424"
-        },
-        {
-          "author": "Jenny Beth Martin",
-          "users": "2674",
-          "views": "1713"
-        }
-      ],
-      "articles": [
-        {
-          "title": "Second round of December Social Security payments goes out in three days",
-          "users": "52430",
-          "views": "56126"
-        },
-        {
-          "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
-          "users": "32832",
-          "views": "33922"
-        },
-        {
-          "title": "Several states refuse to enforce new federal hemp regulations",
-          "users": "10266",
-          "views": "10575"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "5926",
-          "views": "11435"
-        },
-        {
-          "title": "Trump is betting that Democrats take the bait",
-          "users": "4867",
-          "views": "4956"
-        },
-        {
-          "title": "Banana republic justice: Guatemala confiscates American money on internet rumor",
-          "users": "3570",
-          "views": "3626"
-        },
-        {
-          "title": "January Supplemental Security Income direct payment up to $1,029 goes out in 19 days",
-          "users": "3335",
-          "views": "3586"
-        },
-        {
-          "title": "How Chuck Schumer poisoned Washington",
-          "users": "3139",
-          "views": "3270"
-        },
-        {
-          "title": "Iowa Democrat who won after quitting race cannot resign, delaying special election",
-          "users": "2216",
-          "views": "2254"
-        },
-        {
-          "title": "Judge refuses to release girl accused of attempted assault before NYC subway killing",
-          "users": "2211",
-          "views": "2301"
-        },
-        {
-          "title": "January Supplemental Security direct payment up to $1,029 goes out in 18 days",
-          "users": "1978",
-          "views": "2103"
-        },
-        {
-          "title": "They don’t want Jews to be silent. They want Jews to say what they’re told",
-          "users": "1880",
-          "views": "1936"
-        },
-        {
-          "title": "JFK assassination report revelations may not be where conspiracy theorists have been looking",
-          "users": "1876",
-          "views": "1947"
-        },
-        {
-          "title": "Democrats see Netanyahu’s ouster as chance for a ‘reset’ in US-Israeli relations",
-          "users": "1803",
-          "views": "1882"
-        },
-        {
-          "title": "Winners and losers of 2026: Rubio, Fauci … and the Brewers",
-          "users": "1766",
-          "views": "1963"
-        }
-      ],
-      "sections": [
-        {
-          "section": "Finance and Economy",
-          "users": "54234",
-          "views": "57327"
-        },
-        {
-          "section": "World",
-          "users": "37158",
-          "views": "37757"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "13512",
-          "views": "14872"
-        },
-        {
-          "section": "news",
-          "users": "13060",
-          "views": "0"
-        },
-        {
-          "section": "State",
-          "users": "11079",
-          "views": "11603"
-        },
-        {
-          "section": "News",
-          "users": "6178",
-          "views": "6574"
-        },
-        {
-          "section": "In Focus",
-          "users": "5515",
-          "views": "5818"
-        },
-        {
-          "section": "Crime",
-          "users": "4289",
-          "views": "4449"
-        },
-        {
-          "section": "op-eds",
-          "users": "3982",
-          "views": "0"
-        },
-        {
-          "section": "in_focus",
-          "users": "3556",
-          "views": "0"
-        }
-      ]
-    },
     {
       "date": "20261214",
       "totalUsers": 131566,
@@ -1521,70 +1269,70 @@
       "date": "20261219",
       "totalUsers": 249927,
       "newUsers": 138780,
-      "pageviews": 244057,
-      "sessions": 266280,
-      "bounceRate": 0.8021744028841821,
-      "averageSessionDuration": 33.2407132182064,
+      "pageviews": 244056,
+      "sessions": 267233,
+      "bounceRate": 0.7881960685993122,
+      "averageSessionDuration": 76.83716804933523,
       "referrers": [
         {
-          "source": "(not set)",
-          "users": 117796
-        },
-        {
           "source": "newsbreak.com",
-          "users": 60256
+          "users": 140614
         },
         {
           "source": "(direct)",
-          "users": 53901
-        },
-        {
-          "source": "google",
-          "users": 5776
+          "users": 63301
         },
         {
           "source": "smartnews.com",
-          "users": 2761
+          "users": 17696
+        },
+        {
+          "source": "google",
+          "users": 9239
         },
         {
           "source": "newsbreak",
-          "users": 2337
-        },
-        {
-          "source": "(data not available)",
-          "users": 1704
-        },
-        {
-          "source": "facebook.com",
-          "users": 1655
-        },
-        {
-          "source": "(other)",
-          "users": 1428
-        },
-        {
-          "source": "",
-          "users": 1380
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 857
+          "users": 2786
         },
         {
           "source": "realclearpolitics.com",
-          "users": 834
+          "users": 2272
+        },
+        {
+          "source": "facebook.com",
+          "users": 1750
+        },
+        {
+          "source": "(not set)",
+          "users": 1441
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 899
         },
         {
           "source": "t.co",
-          "users": 615
+          "users": 869
         },
         {
           "source": "newsbreakapp.com",
-          "users": 567
+          "users": 834
+        },
+        {
+          "source": "deployer",
+          "users": 832
         },
         {
           "source": "facebook",
-          "users": 462
+          "users": 512
+        },
+        {
+          "source": "bing",
+          "users": 472
+        },
+        {
+          "source": "duckduckgo",
+          "users": 421
         }
       ],
       "authors": [
@@ -1768,6 +1516,258 @@
           "views": "0"
         }
       ]
+    },
+    {
+      "date": "20261220",
+      "totalUsers": 266009,
+      "newUsers": 136892,
+      "pageviews": 294791,
+      "sessions": 282241,
+      "bounceRate": 0.8133510014491162,
+      "averageSessionDuration": 30.919217957461886,
+      "referrers": [
+        {
+          "source": "(not set)",
+          "users": 135170
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 77237
+        },
+        {
+          "source": "(direct)",
+          "users": 38850
+        },
+        {
+          "source": "google",
+          "users": 4590
+        },
+        {
+          "source": "smartnews.com",
+          "users": 2909
+        },
+        {
+          "source": "newsbreak",
+          "users": 2717
+        },
+        {
+          "source": "(other)",
+          "users": 1519
+        },
+        {
+          "source": "(data not available)",
+          "users": 1007
+        },
+        {
+          "source": "",
+          "users": 990
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 973
+        },
+        {
+          "source": "facebook.com",
+          "users": 771
+        },
+        {
+          "source": "facebook",
+          "users": 751
+        },
+        {
+          "source": "t.co",
+          "users": 742
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 727
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 373
+        }
+      ],
+      "authors": [
+        {
+          "author": "Christine Valora",
+          "users": "80362",
+          "views": "82189"
+        },
+        {
+          "author": "Rena Rowe",
+          "users": "60360",
+          "views": "62128"
+        },
+        {
+          "author": "Britta Miller",
+          "users": "57279",
+          "views": "51636"
+        },
+        {
+          "author": "Emily Hallas",
+          "users": "3360",
+          "views": "2101"
+        },
+        {
+          "author": "Carter Schroppe",
+          "users": "2757",
+          "views": "2079"
+        },
+        {
+          "author": "Kaelan Deese",
+          "users": "2332",
+          "views": "1736"
+        },
+        {
+          "author": "Molly Parks",
+          "users": "2259",
+          "views": "1125"
+        },
+        {
+          "author": "Zachary Faria",
+          "users": "1866",
+          "views": "1447"
+        },
+        {
+          "author": "Joe Concha",
+          "users": "1704",
+          "views": "1"
+        },
+        {
+          "author": "Chuck Flint",
+          "users": "1412",
+          "views": "1430"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+          "users": "77701",
+          "views": "79960"
+        },
+        {
+          "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+          "users": "29392",
+          "views": "31682"
+        },
+        {
+          "title": "January 2027 Supplemental Security Income direct payment up to $1,029 goes out in 12 days",
+          "users": "27941",
+          "views": "29941"
+        },
+        {
+          "title": "January 2027 Supplemental Security Income direct payment up to $1,029 goes out in 11 days",
+          "users": "17267",
+          "views": "18445"
+        },
+        {
+          "title": "Judge accuses Trump administration of ‘playing politics’ in order to reinstate blue state grants",
+          "users": "10030",
+          "views": "10290"
+        },
+        {
+          "title": "Senate confirms over 100 Trump nominees before Democrats take majority",
+          "users": "7543",
+          "views": "8125"
+        },
+        {
+          "title": "Venezuelan oil tankers bound for China divert to Southeast Asia",
+          "users": "6976",
+          "views": "7105"
+        },
+        {
+          "title": "Third round of December Social Security goes out in four days",
+          "users": "6212",
+          "views": "7005"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "6013",
+          "views": "11060"
+        },
+        {
+          "title": "January 2027 Supplemental Security Income goes out in 12 days",
+          "users": "3662",
+          "views": "4055"
+        },
+        {
+          "title": "Third round of December Social Security payments goes out in three days",
+          "users": "2198",
+          "views": "2336"
+        },
+        {
+          "title": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
+          "users": "1727",
+          "views": "1822"
+        },
+        {
+          "title": "Four dead in strike on alleged drug boat in Caribbean, US military says",
+          "users": "1703",
+          "views": "1827"
+        },
+        {
+          "title": "The five most stunning moments of 2026",
+          "users": "1670",
+          "views": "1787"
+        },
+        {
+          "title": "Leaked IRS texts show the agency’s true colors",
+          "users": "1405",
+          "views": "1443"
+        }
+      ],
+      "sections": [
+        {
+          "section": "World",
+          "users": "84478",
+          "views": "87268"
+        },
+        {
+          "section": "News",
+          "users": "47737",
+          "views": "51810"
+        },
+        {
+          "section": "White House",
+          "users": "29154",
+          "views": "31698"
+        },
+        {
+          "section": "news",
+          "users": "21669",
+          "views": "0"
+        },
+        {
+          "section": "Energy and Environment",
+          "users": "9963",
+          "views": "10241"
+        },
+        {
+          "section": "Senate",
+          "users": "9466",
+          "views": "10208"
+        },
+        {
+          "section": "policy",
+          "users": "3276",
+          "views": "0"
+        },
+        {
+          "section": "Defense",
+          "users": "3272",
+          "views": "3576"
+        },
+        {
+          "section": "opinion",
+          "users": "3139",
+          "views": "0"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "2675",
+          "views": "2790"
+        }
+      ]
     }
   ],
   "meta": {
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 30,
-    "uniqueSections": 26,
+    "uniqueAuthors": 31,
+    "uniqueSections": 24,
     "sampleAuthors": [
       "Mackenzie Chase",
-      "The Associated Press",
       "Molly Parks",
       "David Zimmermann",
-      "Colton Overcash"
+      "Emily Hallas",
+      "Anna Giaritelli"
     ],
     "sampleSections": [
-      "Finance and Economy",
-      "World",
-      "Op-Eds",
       "news",
-      "State"
+      "News",
+      "Op-Eds",
+      "World",
+      "Finance and Economy"
     ]
   }
 }

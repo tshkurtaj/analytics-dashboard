@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-21T16:49:35.369Z",
+  "updatedAt": "2026-12-22T14:57:29.064Z",
   "range": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-15",
+    "end": "2026-12-21"
   },
   "rows": [
-    {
-      "date": "20261214",
-      "totalUsers": 131566,
-      "newUsers": 69796,
-      "pageviews": 160345,
-      "sessions": 144696,
-      "bounceRate": 0.6991485597390391,
-      "averageSessionDuration": 126.76027715143474,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 46759
-        },
-        {
-          "source": "(direct)",
-          "users": 35954
-        },
-        {
-          "source": "smartnews.com",
-          "users": 23757
-        },
-        {
-          "source": "google",
-          "users": 8940
-        },
-        {
-          "source": "(not set)",
-          "users": 1955
-        },
-        {
-          "source": "newsbreak",
-          "users": 1002
-        },
-        {
-          "source": "deployer",
-          "users": 950
-        },
-        {
-          "source": "facebook.com",
-          "users": 924
-        },
-        {
-          "source": "bing",
-          "users": 793
-        },
-        {
-          "source": "facebook",
-          "users": 754
-        },
-        {
-          "source": "news.google.com",
-          "users": 751
-        },
-        {
-          "source": "t.co",
-          "users": 725
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 723
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 708
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 546
-        }
-      ],
-      "authors": [
-        {
-          "author": "Mackenzie Chase",
-          "users": "22445",
-          "views": "22404"
-        },
-        {
-          "author": "Molly Parks",
-          "users": "8482",
-          "views": "7161"
-        },
-        {
-          "author": "David Zimmermann",
-          "users": "7304",
-          "views": "5875"
-        },
-        {
-          "author": "Emily Hallas",
-          "users": "5444",
-          "views": "4362"
-        },
-        {
-          "author": "Anna Giaritelli",
-          "users": "4343",
-          "views": "4052"
-        },
-        {
-          "author": "Colton Overcash",
-          "users": "4132",
-          "views": "3160"
-        },
-        {
-          "author": "Christian Datoc",
-          "users": "3959",
-          "views": "3071"
-        },
-        {
-          "author": "The Associated Press",
-          "users": "3870",
-          "views": "3917"
-        },
-        {
-          "author": "Washington Examiner",
-          "users": "2522",
-          "views": "1627"
-        },
-        {
-          "author": "Leonid Baratz",
-          "users": "2301",
-          "views": "2113"
-        }
-      ],
-      "articles": [
-        {
-          "title": "January Supplemental Security direct payment up to $1,029 goes out in 18 days",
-          "users": "12843",
-          "views": "13630"
-        },
-        {
-          "title": "Second round of December Social Security payments goes out in three days",
-          "users": "7768",
-          "views": "8280"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7209",
-          "views": "14115"
-        },
-        {
-          "title": "Donald Trump",
-          "users": "4456",
-          "views": "4377"
-        },
-        {
-          "title": "Trump is betting that Democrats take the bait",
-          "users": "4160",
-          "views": "4294"
-        },
-        {
-          "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
-          "users": "3808",
-          "views": "3913"
-        },
-        {
-          "title": "Several states refuse to enforce new federal hemp regulations",
-          "users": "3531",
-          "views": "3706"
-        },
-        {
-          "title": "Which G20 leaders are actually staying at Trump Doral",
-          "users": "3241",
-          "views": "3372"
-        },
-        {
-          "title": "DHS ups self-deportation payments in holiday push for illegal immigrants to leave",
-          "users": "2965",
-          "views": "3135"
-        },
-        {
-          "title": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
-          "users": "2760",
-          "views": "2940"
-        },
-        {
-          "title": "Iran’s dollar-store drone propaganda hides a real Russian and Chinese threat",
-          "users": "2297",
-          "views": "2358"
-        },
-        {
-          "title": "How Chuck Schumer poisoned Washington",
-          "users": "2187",
-          "views": "2253"
-        },
-        {
-          "title": "Trump says he hasn’t spoken to Biden in a long time: ‘I don’t want to embarrass him’",
-          "users": "2120",
-          "views": "2150"
-        },
-        {
-          "title": "Trump floats veto of annual defense act over Democratic guardrails on Iran war",
-          "users": "1653",
-          "views": "1726"
-        },
-        {
-          "title": "Mike Johnson says serving out term depends on where he can have ‘bigger influence’",
-          "users": "1561",
-          "views": "1584"
-        }
-      ],
-      "sections": [
-        {
-          "section": "news",
-          "users": "14605",
-          "views": "0"
-        },
-        {
-          "section": "News",
-          "users": "13284",
-          "views": "14279"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "10200",
-          "views": "11195"
-        },
-        {
-          "section": "World",
-          "users": "8912",
-          "views": "9363"
-        },
-        {
-          "section": "Finance and Economy",
-          "users": "8109",
-          "views": "8603"
-        },
-        {
-          "section": "Crime",
-          "users": "5134",
-          "views": "5487"
-        },
-        {
-          "section": "State",
-          "users": "4591",
-          "views": "4759"
-        },
-        {
-          "section": "op-eds",
-          "users": "4189",
-          "views": "0"
-        },
-        {
-          "section": "policy",
-          "users": "4105",
-          "views": "0"
-        },
-        {
-          "section": "White House",
-          "users": "3863",
-          "views": "4001"
-        }
-      ]
-    },
     {
       "date": "20261215",
       "totalUsers": 141173,
@@ -1522,121 +1270,121 @@
       "totalUsers": 266009,
       "newUsers": 136892,
       "pageviews": 294791,
-      "sessions": 282241,
-      "bounceRate": 0.8133510014491162,
-      "averageSessionDuration": 30.919217957461886,
+      "sessions": 287046,
+      "bounceRate": 0.8134166649247856,
+      "averageSessionDuration": 62.53905578053692,
       "referrers": [
         {
-          "source": "(not set)",
-          "users": 135170
-        },
-        {
           "source": "newsbreak.com",
-          "users": 77237
+          "users": 174288
         },
         {
           "source": "(direct)",
-          "users": 38850
-        },
-        {
-          "source": "google",
-          "users": 4590
+          "users": 48201
         },
         {
           "source": "smartnews.com",
-          "users": 2909
+          "users": 18447
+        },
+        {
+          "source": "google",
+          "users": 7823
         },
         {
           "source": "newsbreak",
-          "users": 2717
-        },
-        {
-          "source": "(other)",
-          "users": 1519
-        },
-        {
-          "source": "(data not available)",
-          "users": 1007
-        },
-        {
-          "source": "",
-          "users": 990
+          "users": 3264
         },
         {
           "source": "realclearpolitics.com",
-          "users": 973
+          "users": 2471
         },
         {
-          "source": "facebook.com",
-          "users": 771
-        },
-        {
-          "source": "facebook",
-          "users": 751
+          "source": "(not set)",
+          "users": 1058
         },
         {
           "source": "t.co",
-          "users": 742
+          "users": 914
+        },
+        {
+          "source": "facebook.com",
+          "users": 834
+        },
+        {
+          "source": "facebook",
+          "users": 802
         },
         {
           "source": "m.facebook.com",
-          "users": 727
+          "users": 769
         },
         {
           "source": "newsbreakapp.com",
-          "users": 373
+          "users": 683
+        },
+        {
+          "source": "bing",
+          "users": 435
+        },
+        {
+          "source": "duckduckgo",
+          "users": 378
+        },
+        {
+          "source": "deployer",
+          "users": 297
         }
       ],
       "authors": [
         {
           "author": "Christine Valora",
-          "users": "80362",
-          "views": "82189"
+          "users": "80394",
+          "views": "82203"
         },
         {
           "author": "Rena Rowe",
-          "users": "60360",
-          "views": "62128"
+          "users": "60874",
+          "views": "62568"
         },
         {
           "author": "Britta Miller",
-          "users": "57279",
-          "views": "51636"
+          "users": "57360",
+          "views": "51712"
         },
         {
           "author": "Emily Hallas",
-          "users": "3360",
-          "views": "2101"
+          "users": "3390",
+          "views": "2116"
         },
         {
           "author": "Carter Schroppe",
-          "users": "2757",
-          "views": "2079"
+          "users": "2765",
+          "views": "2084"
         },
         {
           "author": "Kaelan Deese",
-          "users": "2332",
-          "views": "1736"
+          "users": "2361",
+          "views": "1756"
         },
         {
           "author": "Molly Parks",
-          "users": "2259",
-          "views": "1125"
+          "users": "2283",
+          "views": "1134"
         },
         {
           "author": "Zachary Faria",
-          "users": "1866",
-          "views": "1447"
+          "users": "1877",
+          "views": "1457"
         },
         {
           "author": "Joe Concha",
-          "users": "1704",
+          "users": "1705",
           "views": "1"
         },
         {
           "author": "Chuck Flint",
-          "users": "1412",
-          "views": "1430"
+          "users": "1425",
+          "views": "1443"
         }
       ],
       "articles": [
@@ -1719,37 +1467,37 @@
       "sections": [
         {
           "section": "World",
-          "users": "84478",
-          "views": "87268"
+          "users": "84528",
+          "views": "87335"
         },
         {
           "section": "News",
-          "users": "47737",
-          "views": "51810"
+          "users": "47808",
+          "views": "51887"
         },
         {
           "section": "White House",
-          "users": "29154",
-          "views": "31698"
+          "users": "29422",
+          "views": "31989"
         },
         {
           "section": "news",
-          "users": "21669",
+          "users": "21714",
           "views": "0"
         },
         {
           "section": "Energy and Environment",
-          "users": "9963",
-          "views": "10241"
+          "users": "10043",
+          "views": "10323"
         },
         {
           "section": "Senate",
-          "users": "9466",
-          "views": "10208"
+          "users": "9482",
+          "views": "10222"
         },
         {
           "section": "policy",
-          "users": "3276",
+          "users": "3300",
           "views": "0"
         },
         {
@@ -1759,13 +1507,265 @@
         },
         {
           "section": "opinion",
-          "users": "3139",
+          "users": "3165",
           "views": "0"
         },
         {
           "section": "Op-Eds",
-          "users": "2675",
-          "views": "2790"
+          "users": "2697",
+          "views": "2813"
+        }
+      ]
+    },
+    {
+      "date": "20261221",
+      "totalUsers": 177263,
+      "newUsers": 86181,
+      "pageviews": 200899,
+      "sessions": 191492,
+      "bounceRate": 0.7376130595534017,
+      "averageSessionDuration": 48.928771533735095,
+      "referrers": [
+        {
+          "source": "(not set)",
+          "users": 95857
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 40394
+        },
+        {
+          "source": "(direct)",
+          "users": 23663
+        },
+        {
+          "source": "google",
+          "users": 3221
+        },
+        {
+          "source": "smartnews.com",
+          "users": 2305
+        },
+        {
+          "source": "facebook.com",
+          "users": 2266
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 1698
+        },
+        {
+          "source": "newsbreak",
+          "users": 1424
+        },
+        {
+          "source": "t.co",
+          "users": 982
+        },
+        {
+          "source": "(data not available)",
+          "users": 976
+        },
+        {
+          "source": "reddit.com",
+          "users": 831
+        },
+        {
+          "source": "",
+          "users": 816
+        },
+        {
+          "source": "facebook",
+          "users": 733
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 702
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 700
+        }
+      ],
+      "authors": [
+        {
+          "author": "Christine Valora",
+          "users": "64539",
+          "views": "67890"
+        },
+        {
+          "author": "Rena Rowe",
+          "users": "12747",
+          "views": "11865"
+        },
+        {
+          "author": "Claire Carter",
+          "users": "10936",
+          "views": "8913"
+        },
+        {
+          "author": "Britta Miller",
+          "users": "7179",
+          "views": "5822"
+        },
+        {
+          "author": "Kaelan Deese",
+          "users": "5220",
+          "views": "3906"
+        },
+        {
+          "author": "Karen Harned",
+          "users": "5005",
+          "views": "4712"
+        },
+        {
+          "author": "Anna Giaritelli",
+          "users": "4981",
+          "views": "370"
+        },
+        {
+          "author": "Byron York",
+          "users": "4687",
+          "views": "239"
+        },
+        {
+          "author": "Emily Hallas",
+          "users": "4218",
+          "views": "2918"
+        },
+        {
+          "author": "Timothy P. Carney",
+          "users": "3912",
+          "views": "3934"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+          "users": "63484",
+          "views": "67844"
+        },
+        {
+          "title": "Lauren Boebert announces immediate resignation from Congress",
+          "users": "8265",
+          "views": "8582"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "6846",
+          "views": "13474"
+        },
+        {
+          "title": "Four dead in strike on alleged drug boat in Caribbean, US military says",
+          "users": "5609",
+          "views": "6013"
+        },
+        {
+          "title": "A federal court just stopped Biden’s OSHA from rewriting the law",
+          "users": "5021",
+          "views": "5152"
+        },
+        {
+          "title": "From Thomas Massie, one last Epstein slander",
+          "users": "4460",
+          "views": "4764"
+        },
+        {
+          "title": "FAA's handling of mental health in doubt after suicide of air-traffic controller",
+          "users": "4426",
+          "views": "5138"
+        },
+        {
+          "title": "Are Social Security benefits too generous or too stingy?",
+          "users": "3831",
+          "views": "4080"
+        },
+        {
+          "title": "January 2027 Supplemental Security Income direct payment up to $1,029 goes out in 11 days",
+          "users": "3236",
+          "views": "3482"
+        },
+        {
+          "title": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
+          "users": "2462",
+          "views": "2536"
+        },
+        {
+          "title": "Trump lauds legislative record and knocks Republican defectors",
+          "users": "1795",
+          "views": "1891"
+        },
+        {
+          "title": "Kathy Hochul endorses Alexandria Ocasio-Cortez for Senate",
+          "users": "1765",
+          "views": "1837"
+        },
+        {
+          "title": "Amazon inks deal to build fleet of small nuclear reactors in Pennsylvania",
+          "users": "1667",
+          "views": "1745"
+        },
+        {
+          "title": "January 2027 Supplemental Security Income direct payment up to $1,029 goes out in 12 days",
+          "users": "1614",
+          "views": "1694"
+        },
+        {
+          "title": "Where’s Kash Patel? FBI chief faces renewed calls to make next public appearance amid cyberattacks and outages",
+          "users": "1613",
+          "views": "1642"
+        }
+      ],
+      "sections": [
+        {
+          "section": "World",
+          "users": "65640",
+          "views": "69613"
+        },
+        {
+          "section": "news",
+          "users": "19679",
+          "views": "0"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "8680",
+          "views": "9866"
+        },
+        {
+          "section": "House",
+          "users": "8490",
+          "views": "8687"
+        },
+        {
+          "section": "Defense",
+          "users": "8484",
+          "views": "8918"
+        },
+        {
+          "section": "News",
+          "users": "7139",
+          "views": "7456"
+        },
+        {
+          "section": "daily-memo",
+          "users": "4436",
+          "views": "0"
+        },
+        {
+          "section": "In Focus",
+          "users": "3848",
+          "views": "4100"
+        },
+        {
+          "section": "opinion",
+          "users": "3789",
+          "views": "0"
+        },
+        {
+          "section": "policy",
+          "users": "3529",
+          "views": "0"
         }
       ]
     }
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 31,
-    "uniqueSections": 24,
+    "uniqueAuthors": 26,
+    "uniqueSections": 23,
     "sampleAuthors": [
-      "Mackenzie Chase",
-      "Molly Parks",
-      "David Zimmermann",
+      "Hailey Bullis and Ramsey Touchberry",
+      "Kaelan Deese",
       "Emily Hallas",
-      "Anna Giaritelli"
+      "Claire Carter",
+      "Rena Rowe"
     ],
     "sampleSections": [
       "news",
-      "News",
+      "Defense",
+      "opinion",
       "Op-Eds",
-      "World",
-      "Finance and Economy"
+      "White House"
     ]
   }
 }

@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-24T14:48:12.219Z",
+  "updatedAt": "2026-12-25T14:44:05.320Z",
   "range": {
-    "start": "2026-12-17",
-    "end": "2026-12-23"
+    "start": "2026-12-18",
+    "end": "2026-12-24"
   },
   "rows": [
-    {
-      "date": "20261217",
-      "totalUsers": 161986,
-      "newUsers": 83108,
-      "pageviews": 193792,
-      "sessions": 184887,
-      "bounceRate": 0.6532043897083083,
-      "averageSessionDuration": 119.31086328850054,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 60460
-        },
-        {
-          "source": "(direct)",
-          "users": 42076
-        },
-        {
-          "source": "smartnews.com",
-          "users": 24217
-        },
-        {
-          "source": "google",
-          "users": 7941
-        },
-        {
-          "source": "t.co",
-          "users": 5708
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 3304
-        },
-        {
-          "source": "reddit.com",
-          "users": 2201
-        },
-        {
-          "source": "facebook.com",
-          "users": 1917
-        },
-        {
-          "source": "facebook",
-          "users": 1762
-        },
-        {
-          "source": "newsbreak",
-          "users": 1459
-        },
-        {
-          "source": "(not set)",
-          "users": 1420
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 788
-        },
-        {
-          "source": "bing",
-          "users": 785
-        },
-        {
-          "source": "deployer",
-          "users": 697
-        },
-        {
-          "source": "newsbreakapp.com",
-          "users": 648
-        }
-      ],
-      "authors": [
-        {
-          "author": "Molly Parks",
-          "users": "36612",
-          "views": "31657"
-        },
-        {
-          "author": "Kaelan Deese",
-          "users": "21987",
-          "views": "21156"
-        },
-        {
-          "author": "Salena Zito",
-          "users": "10503",
-          "views": "836"
-        },
-        {
-          "author": "Britta Miller",
-          "users": "9197",
-          "views": "8761"
-        },
-        {
-          "author": "Emily Hallas",
-          "users": "4922",
-          "views": "3856"
-        },
-        {
-          "author": "Byron York",
-          "users": "4705",
-          "views": "51"
-        },
-        {
-          "author": "Claire Carter",
-          "users": "4690",
-          "views": "3700"
-        },
-        {
-          "author": "Bob Cusack",
-          "users": "4630",
-          "views": "2217"
-        },
-        {
-          "author": "Madison Gesiotto Gilbert",
-          "users": "4541",
-          "views": "4379"
-        },
-        {
-          "author": "Rena Rowe",
-          "users": "4250",
-          "views": "3170"
-        }
-      ],
-      "articles": [
-        {
-          "title": "173 Democrats vote to sink constitutional amendment barring noncitizens from voting",
-          "users": "29642",
-          "views": "30512"
-        },
-        {
-          "title": "White House and Blanche urge Thune and Johnson to replace Epstein bill: ‘Bad law’",
-          "users": "19612",
-          "views": "20691"
-        },
-        {
-          "title": "The vice president, his 9-year-old, and a 10-point buck",
-          "users": "10752",
-          "views": "11136"
-        },
-        {
-          "title": "Second round of December Social Security payments goes out today",
-          "users": "7874",
-          "views": "8547"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "7082",
-          "views": "14523"
-        },
-        {
-          "title": "173 Dems vote to sink constitutional amendment barring noncitizen voting",
-          "users": "4651",
-          "views": "5067"
-        },
-        {
-          "title": "Ohioans haven’t forgotten Obama’s IRS scandal. Washington shouldn’t either",
-          "users": "4555",
-          "views": "4663"
-        },
-        {
-          "title": "The Epstein case and the law of diminishing returns",
-          "users": "3451",
-          "views": "3695"
-        },
-        {
-          "title": "Trump says Congress ‘Epstein yips’ after vetoing bill and backs Howard Lutnick",
-          "users": "2510",
-          "views": "2715"
-        },
-        {
-          "title": "Facing one of the toughest days of his presidency, Trump blames ‘Epstein yips’ and backs Lutnick",
-          "users": "2151",
-          "views": "2202"
-        },
-        {
-          "title": "Trump says he doesn’t think Lutnick needs a pardon over Nvidia",
-          "users": "2027",
-          "views": "2094"
-        },
-        {
-          "title": "The five House Republicans who voted against overriding Trump's Epstein veto",
-          "users": "1995",
-          "views": "2078"
-        },
-        {
-          "title": "Zelensky offers to step down if it secures peace with Russia: ‘I’m ready yesterday’",
-          "users": "1944",
-          "views": "2079"
-        },
-        {
-          "title": "Rob Bonta declines to investigate shooting of San Francisco teacher by off-duty customs officer",
-          "users": "1559",
-          "views": "1583"
-        },
-        {
-          "title": "Trump doesn’t need to increase deportations in 2027 — he needs to sustain enforcement",
-          "users": "1520",
-          "views": "1545"
-        }
-      ],
-      "sections": [
-        {
-          "section": "House",
-          "users": "30913",
-          "views": "32001"
-        },
-        {
-          "section": "news",
-          "users": "25597",
-          "views": "0"
-        },
-        {
-          "section": "Justice",
-          "users": "19856",
-          "views": "21246"
-        },
-        {
-          "section": "opinion",
-          "users": "12936",
-          "views": "0"
-        },
-        {
-          "section": "News",
-          "users": "8254",
-          "views": "8844"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "6470",
-          "views": "6716"
-        },
-        {
-          "section": "daily-memo",
-          "users": "4636",
-          "views": "0"
-        },
-        {
-          "section": "Crime",
-          "users": "3391",
-          "views": "3499"
-        },
-        {
-          "section": "policy",
-          "users": "3343",
-          "views": "0"
-        },
-        {
-          "section": "Supreme Court",
-          "users": "3188",
-          "views": "3291"
-        }
-      ]
-    },
     {
       "date": "20261218",
       "totalUsers": 157173,
@@ -1519,72 +1267,72 @@
     },
     {
       "date": "20261223",
-      "totalUsers": 200431,
+      "totalUsers": 200443,
       "newUsers": 85228,
       "pageviews": 232612,
-      "sessions": 222068,
-      "bounceRate": 0.7725111227191671,
-      "averageSessionDuration": 43.8286471648504,
+      "sessions": 217501,
+      "bounceRate": 0.7621528176881945,
+      "averageSessionDuration": 92.43276744466922,
       "referrers": [
         {
-          "source": "(not set)",
-          "users": 121088
-        },
-        {
           "source": "newsbreak.com",
-          "users": 44828
-        },
-        {
-          "source": "(direct)",
-          "users": 16108
+          "users": 121778
         },
         {
           "source": "smartnews.com",
-          "users": 4880
+          "users": 27021
+        },
+        {
+          "source": "(direct)",
+          "users": 24478
         },
         {
           "source": "google",
-          "users": 3449
-        },
-        {
-          "source": "newsbreak",
-          "users": 1652
-        },
-        {
-          "source": "(data not available)",
-          "users": 1383
-        },
-        {
-          "source": "facebook.com",
-          "users": 1200
-        },
-        {
-          "source": "twitter",
-          "users": 1149
+          "users": 6174
         },
         {
           "source": "realclearpolitics.com",
-          "users": 1090
+          "users": 2824
+        },
+        {
+          "source": "newsbreak",
+          "users": 2060
+        },
+        {
+          "source": "facebook.com",
+          "users": 1290
         },
         {
           "source": "t.co",
-          "users": 872
+          "users": 1251
         },
         {
-          "source": "(other)",
-          "users": 818
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 781
-        },
-        {
-          "source": "linkedin.com",
-          "users": 771
+          "source": "twitter",
+          "users": 1190
         },
         {
           "source": "flipboard",
-          "users": 722
+          "users": 1015
+        },
+        {
+          "source": "deployer",
+          "users": 966
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 822
+        },
+        {
+          "source": "linkedin.com",
+          "users": 789
+        },
+        {
+          "source": "(not set)",
+          "users": 705
+        },
+        {
+          "source": "bing",
+          "users": 547
         }
       ],
       "authors": [
@@ -1768,6 +1516,258 @@
           "views": "4549"
         }
       ]
+    },
+    {
+      "date": "20261224",
+      "totalUsers": 129437,
+      "newUsers": 60461,
+      "pageviews": 151626,
+      "sessions": 134771,
+      "bounceRate": 0.6965148288578403,
+      "averageSessionDuration": 46.67818830191214,
+      "referrers": [
+        {
+          "source": "(not set)",
+          "users": 71501
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 22186
+        },
+        {
+          "source": "(direct)",
+          "users": 14357
+        },
+        {
+          "source": "smartnews.com",
+          "users": 4295
+        },
+        {
+          "source": "twitter",
+          "users": 3167
+        },
+        {
+          "source": "facebook.com",
+          "users": 3155
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 2456
+        },
+        {
+          "source": "google",
+          "users": 2191
+        },
+        {
+          "source": "reddit.com",
+          "users": 1184
+        },
+        {
+          "source": "(data not available)",
+          "users": 821
+        },
+        {
+          "source": "newsbreak",
+          "users": 764
+        },
+        {
+          "source": "(other)",
+          "users": 740
+        },
+        {
+          "source": "t.co",
+          "users": 538
+        },
+        {
+          "source": "flipboard",
+          "users": 485
+        },
+        {
+          "source": "",
+          "users": 438
+        }
+      ],
+      "authors": [
+        {
+          "author": "Mackenzie Chase",
+          "users": "15213",
+          "views": "16325"
+        },
+        {
+          "author": "Brady Knox",
+          "users": "13704",
+          "views": "13910"
+        },
+        {
+          "author": "Jose Lev Alvarez",
+          "users": "10065",
+          "views": "8783"
+        },
+        {
+          "author": "Rena Rowe",
+          "users": "8942",
+          "views": "8809"
+        },
+        {
+          "author": "Molly Parks",
+          "users": "8744",
+          "views": "6145"
+        },
+        {
+          "author": "Mia Cathell",
+          "users": "8527",
+          "views": "7249"
+        },
+        {
+          "author": "Anna Giaritelli and David Zimmermann",
+          "users": "6082",
+          "views": "6351"
+        },
+        {
+          "author": "Hudson Crozier",
+          "users": "5033",
+          "views": "1844"
+        },
+        {
+          "author": "Timothy Nerozzi",
+          "users": "4683",
+          "views": "4479"
+        },
+        {
+          "author": "Emzari Gelashvili",
+          "users": "3329",
+          "views": "2877"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Jared Kushner threatens to make Ukraine security guarantee contingent on European deal with Russia",
+          "users": "12090",
+          "views": "12703"
+        },
+        {
+          "title": "Congress must force Puerto Rico to choose or face automatic independence in eight years",
+          "users": "8462",
+          "views": "8523"
+        },
+        {
+          "title": "January Supplemental Security direct payment up to $1,029 goes out in eight days",
+          "users": "8143",
+          "views": "8769"
+        },
+        {
+          "title": "Third round of December Social Security payments goes out today",
+          "users": "7110",
+          "views": "7616"
+        },
+        {
+          "title": "Trump to sign executive order on SNAP enforcement",
+          "users": "6273",
+          "views": "6502"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "6133",
+          "views": "11459"
+        },
+        {
+          "title": "Deportees overpower ICE officers on plane in Ecuador in attempted escape: Report",
+          "users": "6061",
+          "views": "6351"
+        },
+        {
+          "title": "Mike Lawler slams ‘Trump-deranged souls’ who voted against him in midterm election",
+          "users": "5415",
+          "views": "5597"
+        },
+        {
+          "title": "Trump vetoed the Epstein bill knowing he would lose. That was the point",
+          "users": "3315",
+          "views": "3387"
+        },
+        {
+          "title": "Mike Lawler slams ‘Trump-deranged souls’ who voted against him in midterms",
+          "users": "2392",
+          "views": "2496"
+        },
+        {
+          "title": "Virgin Mary statues beheaded in string of pre-Christmas attacks on Brussels churches",
+          "users": "2291",
+          "views": "2385"
+        },
+        {
+          "title": "Can Nigel Farage save Reform UK after months of scandal and Labour layups?",
+          "users": "2165",
+          "views": "2283"
+        },
+        {
+          "title": "US strikes Iranian troops in Iraq in widening shadow campaign, Tehran says",
+          "users": "2110",
+          "views": "2221"
+        },
+        {
+          "title": "Trump’s Iran strategy is on autopilot — and Tehran smells blood",
+          "users": "1981",
+          "views": "2037"
+        },
+        {
+          "title": "Massive valuation discrepancy in Ilhan Omar’s financial disclosures, explained",
+          "users": "1856",
+          "views": "2008"
+        }
+      ],
+      "sections": [
+        {
+          "section": "World",
+          "users": "17638",
+          "views": "18731"
+        },
+        {
+          "section": "news",
+          "users": "17055",
+          "views": "0"
+        },
+        {
+          "section": "Op-Eds",
+          "users": "14066",
+          "views": "14839"
+        },
+        {
+          "section": "News",
+          "users": "11793",
+          "views": "12658"
+        },
+        {
+          "section": "House",
+          "users": "7614",
+          "views": "7798"
+        },
+        {
+          "section": "White House",
+          "users": "7164",
+          "views": "7391"
+        },
+        {
+          "section": "Finance and Economy",
+          "users": "7139",
+          "views": "7654"
+        },
+        {
+          "section": "Immigration",
+          "users": "6961",
+          "views": "7263"
+        },
+        {
+          "section": "opinion",
+          "users": "3236",
+          "views": "0"
+        },
+        {
+          "section": "op-eds",
+          "users": "3195",
+          "views": "0"
+        }
+      ]
     }
   ],
   "meta": {
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 33,
+    "uniqueAuthors": 34,
     "uniqueSections": 25,
     "sampleAuthors": [
       "Molly Parks",
       "Kaelan Deese",
-      "Salena Zito",
-      "Britta Miller",
-      "Emily Hallas"
+      "Zachary Faria",
+      "Emily Hallas",
+      "Anna Giaritelli"
     ],
     "sampleSections": [
       "House",
       "news",
       "Justice",
       "opinion",
-      "News"
+      "Op-Eds"
     ]
   }
 }

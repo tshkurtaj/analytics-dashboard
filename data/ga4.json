@@ -1,262 +1,10 @@
 {
-  "updatedAt": "2026-12-25T14:44:05.320Z",
+  "updatedAt": "2026-12-26T14:06:52.606Z",
   "range": {
-    "start": "2026-12-18",
-    "end": "2026-12-24"
+    "start": "2026-12-19",
+    "end": "2026-12-25"
   },
   "rows": [
-    {
-      "date": "20261218",
-      "totalUsers": 157173,
-      "newUsers": 71229,
-      "pageviews": 186909,
-      "sessions": 164975,
-      "bounceRate": 0.6895105318987725,
-      "averageSessionDuration": 112.00957129363843,
-      "referrers": [
-        {
-          "source": "newsbreak.com",
-          "users": 73462
-        },
-        {
-          "source": "(direct)",
-          "users": 29038
-        },
-        {
-          "source": "smartnews.com",
-          "users": 26933
-        },
-        {
-          "source": "google",
-          "users": 7037
-        },
-        {
-          "source": "facebook.com",
-          "users": 2239
-        },
-        {
-          "source": "t.co",
-          "users": 1829
-        },
-        {
-          "source": "newsbreak",
-          "users": 1255
-        },
-        {
-          "source": "deployer",
-          "users": 1212
-        },
-        {
-          "source": "(not set)",
-          "users": 1210
-        },
-        {
-          "source": "reddit.com",
-          "users": 995
-        },
-        {
-          "source": "facebook",
-          "users": 979
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 736
-        },
-        {
-          "source": "realclearpolitics.com",
-          "users": 707
-        },
-        {
-          "source": "bing",
-          "users": 665
-        },
-        {
-          "source": "lm.facebook.com",
-          "users": 484
-        }
-      ],
-      "authors": [
-        {
-          "author": "Molly Parks",
-          "users": "67289",
-          "views": "63700"
-        },
-        {
-          "author": "Kaelan Deese",
-          "users": "12231",
-          "views": "10801"
-        },
-        {
-          "author": "Zachary Faria",
-          "users": "4785",
-          "views": "4006"
-        },
-        {
-          "author": "Emily Hallas",
-          "users": "4324",
-          "views": "2718"
-        },
-        {
-          "author": "Anna Giaritelli",
-          "users": "4252",
-          "views": "3983"
-        },
-        {
-          "author": "Salena Zito",
-          "users": "3709",
-          "views": "73"
-        },
-        {
-          "author": "Bob Cusack",
-          "users": "3406",
-          "views": "982"
-        },
-        {
-          "author": "Mabinty Quarshie",
-          "users": "3352",
-          "views": "3032"
-        },
-        {
-          "author": "Tiana Lowe Doescher",
-          "users": "2794",
-          "views": "2491"
-        },
-        {
-          "author": "Christine Valora",
-          "users": "2703",
-          "views": "2540"
-        }
-      ],
-      "articles": [
-        {
-          "title": "173 Democrats vote to sink constitutional amendment barring noncitizens from voting",
-          "users": "56904",
-          "views": "58860"
-        },
-        {
-          "title": "White House and Blanche urge Thune and Johnson to replace Epstein bill: ‘Bad law’",
-          "users": "6985",
-          "views": "7337"
-        },
-        {
-          "title": "Washington Examiner – Congress, White House & Political News",
-          "users": "6650",
-          "views": "13129"
-        },
-        {
-          "title": "ICE planning to ramp up arrests across Texas before Hinojosa takes office: Report",
-          "users": "3804",
-          "views": "3951"
-        },
-        {
-          "title": "The vice president, his 9-year-old, and a 10-point buck",
-          "users": "3719",
-          "views": "3897"
-        },
-        {
-          "title": "173 Dems vote to sink constitutional amendment barring noncitizen voting",
-          "users": "2702",
-          "views": "2971"
-        },
-        {
-          "title": "Adam Schiff fights to ensure illegal immigrants can drive big rigs",
-          "users": "2680",
-          "views": "2762"
-        },
-        {
-          "title": "Trump says Congress ‘Epstein yips’ after vetoing bill and backs Howard Lutnick",
-          "users": "2555",
-          "views": "2660"
-        },
-        {
-          "title": "Chief Justice Roberts appoints Air and Space Museum director as interim Smithsonian leader",
-          "users": "2447",
-          "views": "2527"
-        },
-        {
-          "title": "Ohioans haven’t forgotten Obama’s IRS scandal. Washington shouldn’t either",
-          "users": "2377",
-          "views": "2447"
-        },
-        {
-          "title": "Office of Congressional Conduct finds no issues with Ilhan Omar’s financial disclosures",
-          "users": "2285",
-          "views": "2319"
-        },
-        {
-          "title": "Can Trump block the release of more Epstein files after the veto override?",
-          "users": "2270",
-          "views": "2318"
-        },
-        {
-          "title": "Trump doesn’t need to increase deportations in 2027 — he needs to sustain enforcement",
-          "users": "2171",
-          "views": "2197"
-        },
-        {
-          "title": "Tillis threatens to withhold votes until GOP overrides Trump’s Epstein veto",
-          "users": "1892",
-          "views": "1930"
-        },
-        {
-          "title": "Housing is too expensive due to high prices, not because salaries are too low",
-          "users": "1832",
-          "views": "1893"
-        }
-      ],
-      "sections": [
-        {
-          "section": "House",
-          "users": "58479",
-          "views": "60817"
-        },
-        {
-          "section": "news",
-          "users": "19590",
-          "views": "0"
-        },
-        {
-          "section": "Justice",
-          "users": "11020",
-          "views": "11841"
-        },
-        {
-          "section": "opinion",
-          "users": "7170",
-          "views": "0"
-        },
-        {
-          "section": "Op-Eds",
-          "users": "6129",
-          "views": "6516"
-        },
-        {
-          "section": "Immigration",
-          "users": "4296",
-          "views": "4481"
-        },
-        {
-          "section": "Beltway Confidential",
-          "users": "4219",
-          "views": "4449"
-        },
-        {
-          "section": "Senate",
-          "users": "3861",
-          "views": "3990"
-        },
-        {
-          "section": "policy",
-          "users": "3468",
-          "views": "0"
-        },
-        {
-          "section": "Finance",
-          "users": "2897",
-          "views": "3005"
-        }
-      ]
-    },
     {
       "date": "20261219",
       "totalUsers": 249927,
@@ -1522,69 +1270,69 @@
       "totalUsers": 129437,
       "newUsers": 60461,
       "pageviews": 151626,
-      "sessions": 134771,
-      "bounceRate": 0.6965148288578403,
-      "averageSessionDuration": 46.67818830191214,
+      "sessions": 134432,
+      "bounceRate": 0.6905052368483694,
+      "averageSessionDuration": 101.43390024085782,
       "referrers": [
         {
-          "source": "(not set)",
-          "users": 71501
-        },
-        {
           "source": "newsbreak.com",
-          "users": 22186
-        },
-        {
-          "source": "(direct)",
-          "users": 14357
+          "users": 58774
         },
         {
           "source": "smartnews.com",
-          "users": 4295
+          "users": 23774
         },
         {
-          "source": "twitter",
-          "users": 3167
-        },
-        {
-          "source": "facebook.com",
-          "users": 3155
-        },
-        {
-          "source": "m.facebook.com",
-          "users": 2456
+          "source": "(direct)",
+          "users": 20684
         },
         {
           "source": "google",
-          "users": 2191
+          "users": 4538
+        },
+        {
+          "source": "facebook.com",
+          "users": 3210
+        },
+        {
+          "source": "twitter",
+          "users": 3207
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 2489
         },
         {
           "source": "reddit.com",
-          "users": 1184
-        },
-        {
-          "source": "(data not available)",
-          "users": 821
-        },
-        {
-          "source": "newsbreak",
-          "users": 764
-        },
-        {
-          "source": "(other)",
-          "users": 740
+          "users": 1314
         },
         {
           "source": "t.co",
-          "users": 538
+          "users": 1090
+        },
+        {
+          "source": "newsbreak",
+          "users": 1010
         },
         {
           "source": "flipboard",
+          "users": 750
+        },
+        {
+          "source": "deployer",
+          "users": 737
+        },
+        {
+          "source": "(not set)",
           "users": 485
         },
         {
-          "source": "",
-          "users": 438
+          "source": "facebook",
+          "users": 452
+        },
+        {
+          "source": "realclearpolitics.com",
+          "users": 446
         }
       ],
       "authors": [
@@ -1768,6 +1516,258 @@
           "views": "0"
         }
       ]
+    },
+    {
+      "date": "20261225",
+      "totalUsers": 80682,
+      "newUsers": 41978,
+      "pageviews": 97150,
+      "sessions": 87728,
+      "bounceRate": 0.6782669159219405,
+      "averageSessionDuration": 49.0526582006543,
+      "referrers": [
+        {
+          "source": "(not set)",
+          "users": 40970
+        },
+        {
+          "source": "(direct)",
+          "users": 14511
+        },
+        {
+          "source": "newsbreak.com",
+          "users": 9854
+        },
+        {
+          "source": "smartnews.com",
+          "users": 4351
+        },
+        {
+          "source": "twitter",
+          "users": 1940
+        },
+        {
+          "source": "google",
+          "users": 1681
+        },
+        {
+          "source": "facebook.com",
+          "users": 960
+        },
+        {
+          "source": "(data not available)",
+          "users": 841
+        },
+        {
+          "source": "newsbreakapp.com",
+          "users": 803
+        },
+        {
+          "source": "m.facebook.com",
+          "users": 798
+        },
+        {
+          "source": "",
+          "users": 491
+        },
+        {
+          "source": "facebook",
+          "users": 472
+        },
+        {
+          "source": "newsshowcase",
+          "users": 465
+        },
+        {
+          "source": "reddit.com",
+          "users": 385
+        },
+        {
+          "source": "flipboard",
+          "users": 354
+        }
+      ],
+      "authors": [
+        {
+          "author": "Jose Lev Alvarez",
+          "users": "12124",
+          "views": "11317"
+        },
+        {
+          "author": "Adisa Hargett-Robinson",
+          "users": "6381",
+          "views": "6524"
+        },
+        {
+          "author": "Gabrielle M. Etzel",
+          "users": "6180",
+          "views": "5621"
+        },
+        {
+          "author": "Claire Carter",
+          "users": "5849",
+          "views": "4072"
+        },
+        {
+          "author": "Hudson Crozier",
+          "users": "4901",
+          "views": "2883"
+        },
+        {
+          "author": "Mia Cathell",
+          "users": "3823",
+          "views": "3096"
+        },
+        {
+          "author": "Rena Rowe",
+          "users": "3304",
+          "views": "3222"
+        },
+        {
+          "author": "Molly Parks",
+          "users": "3253",
+          "views": "1749"
+        },
+        {
+          "author": "Callie Patteson",
+          "users": "2537",
+          "views": "1187"
+        },
+        {
+          "author": "Ariella Noveck",
+          "users": "2379",
+          "views": "1849"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Congress must force Puerto Rico to choose or face automatic independence in eight years",
+          "users": "10965",
+          "views": "11209"
+        },
+        {
+          "title": "NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat",
+          "users": "5780",
+          "views": "6027"
+        },
+        {
+          "title": "Washington Examiner – Congress, White House & Political News",
+          "users": "5667",
+          "views": "10246"
+        },
+        {
+          "title": "John Kennedy’s year in zingers: The Louisiana senator’s most viral one-liners of 2026",
+          "users": "3885",
+          "views": "4033"
+        },
+        {
+          "title": "Trump to sign executive order on SNAP enforcement",
+          "users": "3088",
+          "views": "3223"
+        },
+        {
+          "title": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
+          "users": "2934",
+          "views": "3075"
+        },
+        {
+          "title": "China threatens to retaliate as Trump says he will sign chip restriction bill",
+          "users": "2260",
+          "views": "2436"
+        },
+        {
+          "title": "New Jersey Democrat gets it right on Hamas and Israel",
+          "users": "1944",
+          "views": "2013"
+        },
+        {
+          "title": "John Kennedy’s year in zingers",
+          "users": "1822",
+          "views": "1948"
+        },
+        {
+          "title": "Mike Lawler slams ‘Trump-deranged souls’ who voted against him in midterm election",
+          "users": "1512",
+          "views": "1557"
+        },
+        {
+          "title": "Blanche approves FBI’s firing of agents who investigated Trump",
+          "users": "1377",
+          "views": "1409"
+        },
+        {
+          "title": "America 250",
+          "users": "1274",
+          "views": "1483"
+        },
+        {
+          "title": "Mike Lawler slams ‘Trump-deranged souls’ who voted against him in midterms",
+          "users": "1267",
+          "views": "1294"
+        },
+        {
+          "title": "ICE officer who shot Renée Good given deadline to respond to lawsuit alleging unjustified use of deadly force",
+          "users": "1102",
+          "views": "1128"
+        },
+        {
+          "title": "Musk calls Dem a 'traitor' over inquiry into Starlink slowdown",
+          "users": "974",
+          "views": "1028"
+        }
+      ],
+      "sections": [
+        {
+          "section": "Op-Eds",
+          "users": "14422",
+          "views": "15095"
+        },
+        {
+          "section": "news",
+          "users": "11191",
+          "views": "0"
+        },
+        {
+          "section": "Entertainment",
+          "users": "5795",
+          "views": "6040"
+        },
+        {
+          "section": "Senate",
+          "users": "3887",
+          "views": "4035"
+        },
+        {
+          "section": "White House",
+          "users": "3487",
+          "views": "3625"
+        },
+        {
+          "section": "policy",
+          "users": "3259",
+          "views": "0"
+        },
+        {
+          "section": "op-eds",
+          "users": "2613",
+          "views": "0"
+        },
+        {
+          "section": "Politics",
+          "users": "2479",
+          "views": "2611"
+        },
+        {
+          "section": "World",
+          "users": "2267",
+          "views": "2362"
+        },
+        {
+          "section": "Economy",
+          "users": "2082",
+          "views": "2198"
+        }
+      ]
     }
   ],
   "meta": {
@@ -1775,21 +1775,21 @@
     "totalAuthorEntries": 70,
     "totalArticleEntries": 105,
     "totalSectionEntries": 70,
-    "uniqueAuthors": 34,
-    "uniqueSections": 25,
+    "uniqueAuthors": 35,
+    "uniqueSections": 26,
     "sampleAuthors": [
+      "Britta Miller",
+      "Rena Rowe",
       "Molly Parks",
-      "Kaelan Deese",
-      "Zachary Faria",
       "Emily Hallas",
-      "Anna Giaritelli"
+      "Sophia Bangura"
     ],
     "sampleSections": [
-      "House",
+      "News",
       "news",
-      "Justice",
-      "opinion",
-      "Op-Eds"
+      "Energy and Environment",
+      "White House",
+      "House"
     ]
   }
 }
